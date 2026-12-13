@@ -1,0 +1,527 @@
+[
+ {
+  "kode": "tiu-001",
+  "topik": "Sinonim",
+  "teks": "Sinonim kata EKSPLISIT adalah ...",
+  "pilihan": [
+   "tersirat",
+   "tersurat",
+   "rumit",
+   "samar",
+   "ringkas"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Eksplisit = tersurat, dinyatakan dengan tegas. Lawannya implisit (tersirat).",
+  "sumber": "KBBI"
+ },
+ {
+  "kode": "tiu-002",
+  "topik": "Sinonim",
+  "teks": "Sinonim kata NISBI adalah ...",
+  "pilihan": [
+   "mutlak",
+   "abadi",
+   "pasti",
+   "relatif",
+   "nyata"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Nisbi = relatif, tidak mutlak.",
+  "sumber": "KBBI"
+ },
+ {
+  "kode": "tiu-003",
+  "topik": "Sinonim",
+  "teks": "Sinonim kata KREDIBEL adalah ...",
+  "pilihan": [
+   "terkenal",
+   "berpengalaman",
+   "dapat dipercaya",
+   "bertanggung jawab",
+   "berwenang"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Kredibel = dapat dipercaya.",
+  "sumber": "KBBI"
+ },
+ {
+  "kode": "tiu-004",
+  "topik": "Sinonim",
+  "teks": "Sinonim kata PARADIGMA adalah ...",
+  "pilihan": [
+   "contoh",
+   "kerangka berpikir",
+   "tujuan",
+   "pendapat",
+   "perbandingan"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Paradigma = model atau kerangka berpikir dalam memandang sesuatu.",
+  "sumber": "KBBI"
+ },
+ {
+  "kode": "tiu-005",
+  "topik": "Antonim",
+  "teks": "Antonim kata PROGRESIF adalah ...",
+  "pilihan": [
+   "maju",
+   "aktif",
+   "cepat",
+   "modern",
+   "kolot"
+  ],
+  "jawaban": 4,
+  "pembahasan": "Progresif = berhaluan ke arah kemajuan. Lawannya regresif atau kolot.",
+  "sumber": "KBBI"
+ },
+ {
+  "kode": "tiu-006",
+  "topik": "Antonim",
+  "teks": "Antonim kata SPORADIS adalah ...",
+  "pilihan": [
+   "jarang",
+   "tersebar",
+   "acak",
+   "kerap",
+   "sedikit"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Sporadis = jarang, sesekali. Lawannya kerap atau sering.",
+  "sumber": "KBBI"
+ },
+ {
+  "kode": "tiu-007",
+  "topik": "Antonim",
+  "teks": "Antonim kata AMBIGU adalah ...",
+  "pilihan": [
+   "bermakna ganda",
+   "samar",
+   "lugas",
+   "rumit",
+   "kabur"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Ambigu = bermakna lebih dari satu. Lawannya lugas atau jelas.",
+  "sumber": "KBBI"
+ },
+ {
+  "kode": "tiu-008",
+  "topik": "Analogi",
+  "teks": "DOKTER : STETOSKOP = PETANI : ...",
+  "pilihan": [
+   "sawah",
+   "padi",
+   "kerbau",
+   "cangkul",
+   "pupuk"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Hubungan profesi dengan alat kerjanya: dokter memakai stetoskop, petani memakai cangkul."
+ },
+ {
+  "kode": "tiu-009",
+  "topik": "Analogi",
+  "teks": "PENULIS : BUKU = KOMPOSER : ...",
+  "pilihan": [
+   "lagu",
+   "piano",
+   "penyanyi",
+   "konser",
+   "nada"
+  ],
+  "jawaban": 0,
+  "pembahasan": "Hubungan profesi dengan hasil karyanya: penulis menghasilkan buku, komposer menghasilkan lagu."
+ },
+ {
+  "kode": "tiu-010",
+  "topik": "Analogi",
+  "teks": "HANGAT : PANAS = SEJUK : ...",
+  "pilihan": [
+   "beku",
+   "dingin",
+   "salju",
+   "angin",
+   "kipas"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Hubungan tingkatan satu level: hangat naik menjadi panas, sejuk naik menjadi dingin. Beku melompat terlalu jauh."
+ },
+ {
+  "kode": "tiu-011",
+  "topik": "Pengelompokan Kata",
+  "teks": "Kata yang TIDAK termasuk kelompoknya adalah ...",
+  "pilihan": [
+   "Mawar",
+   "Melati",
+   "Anggrek",
+   "Beringin",
+   "Kenanga"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Mawar, melati, anggrek, dan kenanga adalah bunga; beringin adalah pohon."
+ },
+ {
+  "kode": "tiu-012",
+  "topik": "Pemahaman Bacaan",
+  "teks": "\"Banyak instansi mengumpulkan data dalam jumlah besar, tetapi tidak semuanya mampu mengubahnya menjadi kebijakan. Tanpa pertanyaan yang jelas, data hanya menjadi tumpukan angka. Oleh karena itu, kemampuan merumuskan masalah sama pentingnya dengan kemampuan mengolah data.\"\n\nIde pokok paragraf di atas adalah ...",
+  "pilihan": [
+   "Instansi besar selalu memiliki banyak data",
+   "Data tidak berguna bagi instansi",
+   "Merumuskan masalah sama pentingnya dengan mengolah data",
+   "Pengolahan data membutuhkan biaya besar",
+   "Semua instansi gagal memanfaatkan data"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Ide pokok ada di kalimat terakhir yang diawali \"Oleh karena itu\". Pilihan lain tidak didukung teks atau terlalu ekstrem."
+ },
+ {
+  "kode": "tiu-013",
+  "topik": "Deret",
+  "teks": "2, 6, 12, 20, 30, ...",
+  "pilihan": [
+   "36",
+   "40",
+   "42",
+   "44",
+   "48"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Selisih 4, 6, 8, 10 → berikutnya +12 → 42."
+ },
+ {
+  "kode": "tiu-014",
+  "topik": "Deret",
+  "teks": "3, 5, 9, 17, 33, ...",
+  "pilihan": [
+   "49",
+   "57",
+   "63",
+   "65",
+   "66"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Selisih 2, 4, 8, 16 (dikali 2) → berikutnya +32 → 65."
+ },
+ {
+  "kode": "tiu-015",
+  "topik": "Deret",
+  "teks": "5, 10, 7, 14, 11, 22, ...",
+  "pilihan": [
+   "19",
+   "20",
+   "25",
+   "33",
+   "44"
+  ],
+  "jawaban": 0,
+  "pembahasan": "Operasi bergantian ×2 lalu −3: 22 − 3 = 19."
+ },
+ {
+  "kode": "tiu-016",
+  "topik": "Deret",
+  "teks": "A, C, F, J, O, ...",
+  "pilihan": [
+   "S",
+   "T",
+   "U",
+   "V",
+   "W"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Posisi huruf 1, 3, 6, 10, 15 (selisih 2, 3, 4, 5) → 21 = U."
+ },
+ {
+  "kode": "tiu-017",
+  "topik": "Deret",
+  "teks": "2, 4, 4, 8, 6, 12, 8, ...",
+  "pilihan": [
+   "10",
+   "12",
+   "14",
+   "16",
+   "18"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Dua deret selang-seling. Posisi ganjil 2, 4, 6, 8; posisi genap 4, 8, 12, 16."
+ },
+ {
+  "kode": "tiu-018",
+  "topik": "Deret",
+  "teks": "1, 1, 2, 3, 5, 8, ...",
+  "pilihan": [
+   "11",
+   "12",
+   "13",
+   "14",
+   "16"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Deret Fibonacci: tiap suku = jumlah dua suku sebelumnya → 5 + 8 = 13."
+ },
+ {
+  "kode": "tiu-019",
+  "topik": "Aritmetika",
+  "teks": "15% dari 240 ditambah 25% dari 180 adalah ...",
+  "pilihan": [
+   "72",
+   "75",
+   "81",
+   "84",
+   "90"
+  ],
+  "jawaban": 2,
+  "pembahasan": "36 + 45 = 81."
+ },
+ {
+  "kode": "tiu-020",
+  "topik": "Aritmetika",
+  "teks": "√144 + 3² × 2 = ...",
+  "pilihan": [
+   "30",
+   "42",
+   "48",
+   "162",
+   "24"
+  ],
+  "jawaban": 0,
+  "pembahasan": "Pangkat/akar dan perkalian dulu: 12 + 18 = 30."
+ },
+ {
+  "kode": "tiu-021",
+  "topik": "Aritmetika",
+  "teks": "Jika x + 2y = 10 dan x − y = 1, maka x × y = ...",
+  "pilihan": [
+   "8",
+   "10",
+   "12",
+   "14",
+   "16"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Kurangkan kedua persamaan: 3y = 9 → y = 3, x = 4. x × y = 12."
+ },
+ {
+  "kode": "tiu-022",
+  "topik": "Soal Cerita",
+  "teks": "Harga barang Rp200.000 didiskon 20%, lalu didiskon lagi 10%. Harga akhirnya ...",
+  "pilihan": [
+   "Rp140.000",
+   "Rp144.000",
+   "Rp150.000",
+   "Rp156.000",
+   "Rp160.000"
+  ],
+  "jawaban": 1,
+  "pembahasan": "200.000 × 0,8 × 0,9 = 144.000. Diskon bertingkat tidak dijumlah (bukan 30%)."
+ },
+ {
+  "kode": "tiu-023",
+  "topik": "Soal Cerita",
+  "teks": "A dapat menyelesaikan pekerjaan dalam 6 hari, B dalam 3 hari. Jika dikerjakan bersama, pekerjaan selesai dalam ... hari.",
+  "pilihan": [
+   "1",
+   "2",
+   "3",
+   "4,5",
+   "9"
+  ],
+  "jawaban": 1,
+  "pembahasan": "1/6 + 1/3 = 1/2 per hari → 2 hari."
+ },
+ {
+  "kode": "tiu-024",
+  "topik": "Soal Cerita",
+  "teks": "Rata-rata 5 bilangan adalah 40. Setelah ditambah satu bilangan, rata-ratanya menjadi 42. Bilangan yang ditambahkan adalah ...",
+  "pilihan": [
+   "42",
+   "46",
+   "50",
+   "52",
+   "54"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Total awal 200, total baru 6 × 42 = 252. Selisihnya 52."
+ },
+ {
+  "kode": "tiu-025",
+  "topik": "Soal Cerita",
+  "teks": "Perbandingan uang A dan B adalah 3 : 5. Jumlah uang keduanya Rp400.000. Uang B adalah ...",
+  "pilihan": [
+   "Rp150.000",
+   "Rp200.000",
+   "Rp240.000",
+   "Rp250.000",
+   "Rp267.000"
+  ],
+  "jawaban": 3,
+  "pembahasan": "B = 5/8 × 400.000 = 250.000."
+ },
+ {
+  "kode": "tiu-026",
+  "topik": "Soal Cerita",
+  "teks": "Jumlah pendaftar naik dari 80 orang menjadi 100 orang. Persentase kenaikannya ...",
+  "pilihan": [
+   "20%",
+   "22,5%",
+   "25%",
+   "30%",
+   "80%"
+  ],
+  "jawaban": 2,
+  "pembahasan": "(100 − 80) / 80 = 25%. Pembaginya nilai lama."
+ },
+ {
+  "kode": "tiu-027",
+  "topik": "Silogisme",
+  "teks": "Semua pegawai teladan disiplin.\nSebagian staf adalah pegawai teladan.\nKesimpulan yang tepat adalah ...",
+  "pilihan": [
+   "Semua staf disiplin",
+   "Sebagian staf disiplin",
+   "Semua yang disiplin adalah pegawai teladan",
+   "Sebagian staf tidak disiplin",
+   "Tidak ada staf yang disiplin"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Staf yang merupakan pegawai teladan pasti disiplin, jadi sebagian staf disiplin. Pilihan D tidak bisa dipastikan."
+ },
+ {
+  "kode": "tiu-028",
+  "topik": "Silogisme",
+  "teks": "Semua pegawai yang lembur mendapat uang lembur.\nAndi tidak mendapat uang lembur.\nKesimpulan yang tepat adalah ...",
+  "pilihan": [
+   "Andi lembur",
+   "Andi tidak lembur",
+   "Andi mungkin lembur",
+   "Andi pegawai baru",
+   "Tidak dapat disimpulkan"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Modus tollens: jika P maka Q; tidak Q → tidak P."
+ },
+ {
+  "kode": "tiu-029",
+  "topik": "Silogisme",
+  "teks": "Jika hujan, jalan basah.\nJalan basah.\nKesimpulan yang tepat adalah ...",
+  "pilihan": [
+   "Pasti hujan",
+   "Pasti tidak hujan",
+   "Jalan licin",
+   "Hujan deras",
+   "Tidak dapat dipastikan apakah hujan"
+  ],
+  "jawaban": 4,
+  "pembahasan": "Q terjadi tidak membuktikan P (jalan bisa basah karena disiram). Ini jebakan yang sering muncul."
+ },
+ {
+  "kode": "tiu-030",
+  "topik": "Silogisme",
+  "teks": "Jika rajin belajar, maka lulus ujian.\nJika lulus ujian, maka diangkat menjadi CPNS.\nKesimpulan yang tepat adalah ...",
+  "pilihan": [
+   "Jika diangkat menjadi CPNS, maka rajin belajar",
+   "Jika rajin belajar, maka diangkat menjadi CPNS",
+   "Jika tidak lulus ujian, maka tidak diangkat menjadi CPNS",
+   "Jika tidak rajin belajar, maka tidak diangkat",
+   "Jika diangkat menjadi CPNS, maka lulus ujian"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Silogisme: P → Q dan Q → R, maka P → R. Pilihan lain adalah konvers atau invers yang tidak sah."
+ },
+ {
+  "kode": "tiu-031",
+  "topik": "Silogisme",
+  "teks": "Ingkaran dari \"Semua peserta hadir tepat waktu\" adalah ...",
+  "pilihan": [
+   "Semua peserta tidak hadir tepat waktu",
+   "Ada peserta yang tidak hadir tepat waktu",
+   "Tidak ada peserta yang hadir tepat waktu",
+   "Ada peserta yang hadir tepat waktu",
+   "Semua peserta terlambat"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Ingkaran \"semua\" adalah \"ada/beberapa ... tidak\"."
+ },
+ {
+  "kode": "tiu-032",
+  "topik": "Analitis",
+  "teks": "Lima orang (A, B, C, D, E) mengantre.\n• E paling depan.\n• A berada di depan B.\n• B tepat di depan D.\n• C berada di belakang D.\nSiapa yang paling belakang?",
+  "pilihan": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Urutan: E, A, B, D, C. Mulai dari informasi yang pasti (E paling depan, B tepat di depan D)."
+ },
+ {
+  "kode": "tiu-033",
+  "topik": "Analitis",
+  "teks": "Hari ini Rabu. 100 hari lagi adalah hari ...",
+  "pilihan": [
+   "Kamis",
+   "Jumat",
+   "Sabtu",
+   "Minggu",
+   "Senin"
+  ],
+  "jawaban": 1,
+  "pembahasan": "100 ÷ 7 = 14 sisa 2. Rabu + 2 hari = Jumat."
+ },
+ {
+  "kode": "tiu-034",
+  "topik": "Analitis",
+  "teks": "Dari 40 pegawai, 25 mengikuti pelatihan TIK, 20 mengikuti pelatihan bahasa, dan 8 mengikuti keduanya. Berapa pegawai yang tidak mengikuti keduanya?",
+  "pilihan": [
+   "3",
+   "5",
+   "8",
+   "12",
+   "15"
+  ],
+  "jawaban": 0,
+  "pembahasan": "Ikut minimal satu = 25 + 20 − 8 = 37. Tidak ikut keduanya = 40 − 37 = 3."
+ },
+ {
+  "kode": "tiu-035",
+  "topik": "Analitis",
+  "teks": "Sudut terkecil antara jarum jam dan jarum menit pada pukul 03.30 adalah ...",
+  "pilihan": [
+   "60°",
+   "75°",
+   "90°",
+   "105°",
+   "120°"
+  ],
+  "jawaban": 1,
+  "pembahasan": "|30 × 3 − 5,5 × 30| = |90 − 165| = 75°. Jarum jam ikut bergeser setengah jalan menuju angka 4."
+ },
+ {
+  "kode": "tiu-036",
+  "topik": "Silogisme",
+  "teks": "Semua pegawai bidang TI wajib mengikuti pelatihan.\nSebagian peserta pelatihan mendapat sertifikat.\nKesimpulan yang tepat adalah ...",
+  "pilihan": [
+   "Semua pegawai bidang TI mendapat sertifikat",
+   "Sebagian pegawai bidang TI mendapat sertifikat",
+   "Tidak ada pegawai bidang TI yang mendapat sertifikat",
+   "Semua yang mendapat sertifikat adalah pegawai bidang TI",
+   "Tidak dapat ditarik kesimpulan yang pasti"
+  ],
+  "jawaban": 4,
+  "pembahasan": "Peserta yang mendapat sertifikat belum tentu pegawai bidang TI, jadi tidak ada kesimpulan pasti."
+ },
+ {
+  "kode": "tiu-037",
+  "topik": "Analitis",
+  "teks": "Rina lebih tinggi dari Sari. Sari lebih tinggi dari Tia. Uli lebih tinggi dari Rina.\nSiapa yang paling tinggi?",
+  "pilihan": [
+   "Rina",
+   "Sari",
+   "Tia",
+   "Uli",
+   "Tidak dapat ditentukan"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Urutan: Uli > Rina > Sari > Tia."
+ }
+]

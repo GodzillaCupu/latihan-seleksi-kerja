@@ -1,0 +1,35 @@
+{
+  "name": "latihan-seleksi-kerja",
+  "private": true,
+  "description": "Platform latihan soal ujian masuk kerja (CPNS, BUMN, tes kerja umum): web latihan publik dan web moderator.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev -w @lsk/web",
+    "dev:moderator": "npm run dev -w @lsk/moderator",
+    "build:web": "npm run build -w @lsk/web",
+    "build:moderator": "npm run build -w @lsk/moderator",
+    "db:push": "npm run push -w @lsk/db",
+    "db:seed": "npm run seed -w @lsk/db",
+    "db:seed:force": "npm run seed -w @lsk/db -- --force",
+    "test": "vitest run",
+    "typecheck": "tsc -p packages/core && tsc -p packages/pdf-import && tsc -p packages/db && tsc -p apps/web && tsc -p apps/moderator",
+    "e2e:fixtures": "node e2e/fixtures/generate.mjs",
+    "e2e:prepare": "node e2e/scripts/prepare.mjs",
+    "e2e:run": "playwright test -c e2e/playwright.config.ts",
+    "e2e": "npm run e2e:prepare && npm run e2e:run",
+    "verify": "node scripts/verify.mjs",
+    "hooks:install": "node scripts/install-hooks.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "pdf-lib": "^1.17.1",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

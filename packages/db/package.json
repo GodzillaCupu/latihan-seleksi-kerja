@@ -1,0 +1,27 @@
+{
+  "name": "@lsk/db",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Skema Drizzle, klien database (Neon atau PGlite lokal), push, dan seed.",
+  "exports": {
+    ".": "./src/index.ts",
+    "./schema": "./src/schema.ts"
+  },
+  "scripts": {
+    "generate": "drizzle-kit generate",
+    "push": "tsx src/push.ts",
+    "seed": "tsx src/seed.ts"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.3.0",
+    "@lsk/core": "*",
+    "@neondatabase/serverless": "^1.0.0",
+    "drizzle-orm": "^0.44.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "drizzle-kit": "^0.31.0",
+    "tsx": "^4.20.0"
+  }
+}

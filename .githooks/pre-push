@@ -1,0 +1,15 @@
+#!/bin/sh
+# Hook pre-push tanpa dependensi: menjalankan `npm run verify` sebelum push.
+#   SKIP_VERIFY=1 git push   -> lewati hook
+#   VERIFY_FULL=1 git push   -> termasuk tes @ocr (butuh jaringan, lambat)
+if [ "$SKIP_VERIFY" = "1" ]; then
+  echo "pre-push: SKIP_VERIFY=1, pemeriksaan dilewati."
+  exit 0
+fi
+if [ "$VERIFY_FULL" = "1" ]; then
+  unset VERIFY_FAST
+else
+  export VERIFY_FAST=1
+fi
+echo "pre-push: menjalankan npm run verify (VERIFY_FAST=${VERIFY_FAST:-0})..."
+npm run verify || { echo "pre-push: verify gagal, push dibatalkan."; exit 1; }

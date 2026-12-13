@@ -1,0 +1,212 @@
+[
+ {
+  "kode": "skb-asn-001",
+  "topik": "Pengetahuan Umum ASN",
+  "teks": "Undang-undang yang saat ini mengatur Aparatur Sipil Negara dan menggantikan UU Nomor 5 Tahun 2014 adalah ...",
+  "pilihan": [
+   "UU Nomor 43 Tahun 1999",
+   "UU Nomor 25 Tahun 2009",
+   "UU Nomor 20 Tahun 2023",
+   "UU Nomor 23 Tahun 2014",
+   "UU Nomor 30 Tahun 2014"
+  ],
+  "jawaban": 2,
+  "pembahasan": "UU 20/2023 tentang ASN mencabut UU 5/2014. UU 25/2009 mengatur pelayanan publik, UU 23/2014 pemerintahan daerah, UU 30/2014 administrasi pemerintahan.",
+  "sumber": "UU 20/2023 tentang Aparatur Sipil Negara"
+ },
+ {
+  "kode": "skb-asn-002",
+  "topik": "Pengetahuan Umum ASN",
+  "teks": "Pegawai ASN terdiri atas ...",
+  "pilihan": [
+   "PNS dan honorer",
+   "PNS dan PPPK",
+   "PNS, PPPK, dan tenaga kontrak",
+   "PNS dan TNI/Polri",
+   "PNS pusat dan PNS daerah"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Pegawai ASN terdiri atas Pegawai Negeri Sipil (PNS) dan Pegawai Pemerintah dengan Perjanjian Kerja (PPPK).",
+  "sumber": "UU 20/2023 tentang ASN"
+ },
+ {
+  "kode": "skb-asn-003",
+  "topik": "Nilai Dasar ASN",
+  "teks": "Core values ASN \"BerAKHLAK\" adalah singkatan dari ...",
+  "pilihan": [
+   "Berorientasi Pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif",
+   "Bertanggung jawab, Amanah, Kreatif, Handal, Loyal, Aktif, Kooperatif",
+   "Berintegritas, Akuntabel, Komitmen, Harmonis, Lugas, Adil, Kompeten",
+   "Berorientasi hasil, Aktif, Kreatif, Humanis, Loyal, Antusias, Kolaboratif",
+   "Bersih, Akuntabel, Kompeten, Harmonis, Legal, Adaptif, Konsisten"
+  ],
+  "jawaban": 0,
+  "pembahasan": "BerAKHLAK diluncurkan Presiden pada 27 Juli 2021 bersama employer branding \"Bangga Melayani Bangsa\".",
+  "sumber": "SE MenPANRB 20/2021 tentang Implementasi Core Values dan Employer Branding ASN"
+ },
+ {
+  "kode": "skb-asn-004",
+  "topik": "Nilai Dasar ASN",
+  "teks": "Employer branding ASN yang diluncurkan bersama core values BerAKHLAK adalah ...",
+  "pilihan": [
+   "Melayani Sepenuh Hati",
+   "Bangga Melayani Bangsa",
+   "ASN Unggul Indonesia Maju",
+   "Bekerja untuk Negeri",
+   "Abdi Negara Abdi Masyarakat"
+  ],
+  "jawaban": 1,
+  "pembahasan": "\"Bangga Melayani Bangsa\" adalah employer branding ASN.",
+  "sumber": "SE MenPANRB 20/2021"
+ },
+ {
+  "kode": "skb-asn-005",
+  "topik": "Disiplin PNS",
+  "teks": "Peraturan Pemerintah yang mengatur disiplin PNS saat ini adalah ...",
+  "pilihan": [
+   "PP 53/2010",
+   "PP 94/2021",
+   "PP 11/2017",
+   "PP 17/2020",
+   "PP 42/2004"
+  ],
+  "jawaban": 1,
+  "pembahasan": "PP 94/2021 menggantikan PP 53/2010. PP 11/2017 (diubah PP 17/2020) mengatur manajemen PNS; PP 42/2004 tentang pembinaan jiwa korps dan kode etik PNS.",
+  "sumber": "PP 94/2021 tentang Disiplin PNS"
+ },
+ {
+  "kode": "skb-asn-006",
+  "topik": "Disiplin PNS",
+  "teks": "Menurut PP 94/2021, yang termasuk jenis hukuman disiplin RINGAN adalah ...",
+  "pilihan": [
+   "Pemotongan tunjangan kinerja 25% selama 6 bulan",
+   "Penurunan jabatan setingkat lebih rendah selama 12 bulan",
+   "Teguran tertulis",
+   "Pembebasan dari jabatan menjadi jabatan pelaksana",
+   "Pemberhentian dengan hormat tidak atas permintaan sendiri"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Hukuman ringan: teguran lisan, teguran tertulis, pernyataan tidak puas secara tertulis. Pemotongan tunjangan kinerja termasuk hukuman sedang; penurunan/pembebasan jabatan dan pemberhentian termasuk hukuman berat.",
+  "sumber": "PP 94/2021 Pasal 8"
+ },
+ {
+  "kode": "skb-asn-007",
+  "topik": "Disiplin PNS",
+  "teks": "Tingkat hukuman disiplin PNS menurut PP 94/2021 terdiri atas ...",
+  "pilihan": [
+   "Ringan dan berat",
+   "Ringan, sedang, dan berat",
+   "Teguran, peringatan, dan pemecatan",
+   "Administratif dan pidana",
+   "Ringan, sedang, berat, dan sangat berat"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Ada tiga tingkat: ringan, sedang, dan berat.",
+  "sumber": "PP 94/2021 Pasal 8 ayat (1)"
+ },
+ {
+  "kode": "skb-asn-008",
+  "topik": "Manajemen PNS",
+  "teks": "Calon PNS wajib menjalani masa percobaan selama ...",
+  "pilihan": [
+   "3 bulan",
+   "6 bulan",
+   "1 tahun",
+   "2 tahun",
+   "Sesuai penilaian atasan"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Masa percobaan CPNS adalah 1 tahun, termasuk pelatihan dasar (latsar).",
+  "sumber": "PP 11/2017 tentang Manajemen PNS Pasal 34"
+ },
+ {
+  "kode": "skb-asn-009",
+  "topik": "Pelayanan Publik",
+  "teks": "Undang-undang yang mengatur tentang pelayanan publik adalah ...",
+  "pilihan": [
+   "UU 14/2008",
+   "UU 25/2009",
+   "UU 37/2008",
+   "UU 30/2014",
+   "UU 12/2011"
+  ],
+  "jawaban": 1,
+  "pembahasan": "UU 25/2009 tentang Pelayanan Publik. UU 14/2008 tentang Keterbukaan Informasi Publik; UU 37/2008 tentang Ombudsman RI.",
+  "sumber": "UU 25/2009 tentang Pelayanan Publik"
+ },
+ {
+  "kode": "skb-asn-010",
+  "topik": "Pelayanan Publik",
+  "teks": "Lembaga negara yang berwenang mengawasi penyelenggaraan pelayanan publik dan menerima laporan maladministrasi adalah ...",
+  "pilihan": [
+   "Komisi Pemberantasan Korupsi",
+   "Ombudsman Republik Indonesia",
+   "Badan Pemeriksa Keuangan",
+   "Komisi Aparatur Sipil Negara",
+   "Badan Kepegawaian Negara"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Ombudsman RI mengawasi pelayanan publik dan menangani laporan maladministrasi.",
+  "sumber": "UU 37/2008 tentang Ombudsman Republik Indonesia"
+ },
+ {
+  "kode": "skb-asn-011",
+  "topik": "Keterbukaan Informasi",
+  "teks": "Hak masyarakat untuk memperoleh informasi dari badan publik diatur dalam ...",
+  "pilihan": [
+   "UU 14/2008 tentang Keterbukaan Informasi Publik",
+   "UU 11/2008 tentang ITE",
+   "UU 25/2009 tentang Pelayanan Publik",
+   "UU 27/2022 tentang Pelindungan Data Pribadi",
+   "UU 40/1999 tentang Pers"
+  ],
+  "jawaban": 0,
+  "pembahasan": "UU 14/2008 mengatur keterbukaan informasi publik dan kewajiban badan publik menyediakan informasi.",
+  "sumber": "UU 14/2008"
+ },
+ {
+  "kode": "skb-asn-012",
+  "topik": "Pemerintahan Digital",
+  "teks": "Sistem Pemerintahan Berbasis Elektronik (SPBE) diatur dalam ...",
+  "pilihan": [
+   "Perpres 95/2018",
+   "PP 71/2019",
+   "Inpres 3/2003",
+   "UU 11/2008",
+   "Perpres 39/2019"
+  ],
+  "jawaban": 0,
+  "pembahasan": "Perpres 95/2018 tentang SPBE. Perpres 39/2019 mengatur Satu Data Indonesia; PP 71/2019 penyelenggaraan sistem dan transaksi elektronik.",
+  "sumber": "Perpres 95/2018 tentang Sistem Pemerintahan Berbasis Elektronik"
+ },
+ {
+  "kode": "skb-asn-013",
+  "topik": "Pemerintahan Digital",
+  "teks": "Kebijakan tata kelola data pemerintah agar data akurat, mutakhir, terpadu, dan mudah dibagipakaikan disebut ...",
+  "pilihan": [
+   "SPBE",
+   "Satu Data Indonesia",
+   "Open Government Partnership",
+   "e-Budgeting",
+   "Sistem Informasi ASN"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Satu Data Indonesia diatur dalam Perpres 39/2019.",
+  "sumber": "Perpres 39/2019 tentang Satu Data Indonesia"
+ },
+ {
+  "kode": "skb-asn-014",
+  "topik": "Pengetahuan Umum ASN",
+  "teks": "Hari Ulang Tahun Korps Pegawai Republik Indonesia (KORPRI) diperingati setiap tanggal ...",
+  "pilihan": [
+   "17 Agustus",
+   "29 November",
+   "10 November",
+   "1 Oktober",
+   "28 Oktober"
+  ],
+  "jawaban": 1,
+  "pembahasan": "KORPRI dibentuk 29 November 1971 berdasarkan Keppres 82/1971.",
+  "sumber": "Keputusan Presiden 82/1971 tentang Korps Pegawai Republik Indonesia"
+ }
+]

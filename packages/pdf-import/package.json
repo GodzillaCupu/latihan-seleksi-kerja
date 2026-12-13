@@ -1,0 +1,16 @@
+{
+  "name": "@lsk/pdf-import",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ekstraksi soal dari PDF digital dan PDF scan (OCR gratis di browser) menjadi draf soal terstruktur.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./parse": "./src/parse.ts",
+    "./extract": "./src/extract.ts"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^5.4.0",
+    "tesseract.js": "^7.0.0"
+  }
+}

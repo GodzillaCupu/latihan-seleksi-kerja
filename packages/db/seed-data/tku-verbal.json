@@ -1,0 +1,170 @@
+[
+ {
+  "kode": "tku-verbal-001",
+  "topik": "Verbal",
+  "teks": "Sinonim: EKSPLISIT",
+  "pilihan": [
+   "tersirat",
+   "tersurat",
+   "rumit",
+   "samar",
+   "ringkas"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Eksplisit = tersurat, dinyatakan dengan tegas. Lawannya implisit (tersirat)."
+ },
+ {
+  "kode": "tku-verbal-002",
+  "topik": "Verbal",
+  "teks": "Sinonim: KONKLUSI",
+  "pilihan": [
+   "kesimpulan",
+   "pendahuluan",
+   "pertanyaan",
+   "kesepakatan",
+   "dugaan"
+  ],
+  "jawaban": 0,
+  "pembahasan": "Konklusi = kesimpulan."
+ },
+ {
+  "kode": "tku-verbal-003",
+  "topik": "Verbal",
+  "teks": "Sinonim: NISBI",
+  "pilihan": [
+   "mutlak",
+   "abadi",
+   "pasti",
+   "relatif",
+   "nyata"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Nisbi = relatif, tidak mutlak."
+ },
+ {
+  "kode": "tku-verbal-004",
+  "topik": "Verbal",
+  "teks": "Sinonim: KREDIBEL",
+  "pilihan": [
+   "terkenal",
+   "berpengalaman",
+   "dapat dipercaya",
+   "bertanggung jawab",
+   "berwenang"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Kredibel = dapat dipercaya."
+ },
+ {
+  "kode": "tku-verbal-005",
+  "topik": "Verbal",
+  "teks": "Antonim: PROGRESIF",
+  "pilihan": [
+   "maju",
+   "aktif",
+   "cepat",
+   "modern",
+   "kolot"
+  ],
+  "jawaban": 4,
+  "pembahasan": "Progresif = berhaluan maju. Lawannya regresif/kolot."
+ },
+ {
+  "kode": "tku-verbal-006",
+  "topik": "Verbal",
+  "teks": "Antonim: SPORADIS",
+  "pilihan": [
+   "jarang",
+   "tersebar",
+   "acak",
+   "kerap",
+   "sedikit"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Sporadis = jarang, sesekali. Lawannya kerap/sering."
+ },
+ {
+  "kode": "tku-verbal-007",
+  "topik": "Verbal",
+  "teks": "Antonim: AMBIGU",
+  "pilihan": [
+   "bermakna ganda",
+   "samar",
+   "lugas",
+   "rumit",
+   "kabur"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Ambigu = bermakna ganda. Lawannya lugas/jelas."
+ },
+ {
+  "kode": "tku-verbal-008",
+  "topik": "Verbal",
+  "teks": "Analogi: DOKTER : STETOSKOP = PETANI : ...",
+  "pilihan": [
+   "sawah",
+   "padi",
+   "kerbau",
+   "cangkul",
+   "pupuk"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Hubungan profesi : alat kerjanya. Petani memakai cangkul."
+ },
+ {
+  "kode": "tku-verbal-009",
+  "topik": "Verbal",
+  "teks": "Analogi: AIR : HAUS = MAKANAN : ...",
+  "pilihan": [
+   "kenyang",
+   "lapar",
+   "nasi",
+   "piring",
+   "dapur"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Air menghilangkan haus; makanan menghilangkan lapar."
+ },
+ {
+  "kode": "tku-verbal-010",
+  "topik": "Verbal",
+  "teks": "Analogi: PENULIS : BUKU = KOMPOSER : ...",
+  "pilihan": [
+   "lagu",
+   "piano",
+   "penyanyi",
+   "konser",
+   "nada"
+  ],
+  "jawaban": 0,
+  "pembahasan": "Profesi : hasil karyanya. Komposer menciptakan lagu."
+ },
+ {
+  "kode": "tku-verbal-011",
+  "topik": "Verbal",
+  "teks": "Kata yang TIDAK termasuk kelompoknya:",
+  "pilihan": [
+   "Mawar",
+   "Melati",
+   "Anggrek",
+   "Beringin",
+   "Kenanga"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Mawar, melati, anggrek, kenanga adalah bunga; beringin adalah pohon."
+ },
+ {
+  "kode": "tku-verbal-012",
+  "topik": "Verbal",
+  "teks": "\"Banyak perusahaan mengumpulkan data dalam jumlah besar, tetapi tidak semuanya mampu mengubahnya menjadi keputusan. Tanpa pertanyaan bisnis yang jelas, data hanya menjadi tumpukan angka. Oleh karena itu, kemampuan merumuskan pertanyaan sama pentingnya dengan kemampuan mengolah data.\"\n\nIde pokok paragraf di atas adalah ...",
+  "pilihan": [
+   "Perusahaan besar selalu memiliki banyak data",
+   "Data tidak berguna bagi perusahaan",
+   "Merumuskan pertanyaan bisnis sama pentingnya dengan mengolah data",
+   "Pengolahan data membutuhkan biaya besar",
+   "Semua perusahaan gagal memanfaatkan data"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Ide pokok ada di kalimat terakhir (diawali 'Oleh karena itu'). Pilihan lain tidak didukung teks atau terlalu ekstrem."
+ }
+]

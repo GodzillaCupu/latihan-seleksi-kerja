@@ -1,0 +1,170 @@
+[
+ {
+  "kode": "tku-logika-001",
+  "topik": "Logika",
+  "teks": "Semua analis teliti.\nSebagian karyawan adalah analis.\nKesimpulan:",
+  "pilihan": [
+   "Semua karyawan teliti",
+   "Sebagian karyawan teliti",
+   "Semua yang teliti adalah analis",
+   "Sebagian karyawan tidak teliti",
+   "Tidak ada karyawan yang teliti"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Karyawan yang analis pasti teliti, jadi sebagian karyawan teliti. Pilihan D tidak bisa dipastikan."
+ },
+ {
+  "kode": "tku-logika-002",
+  "topik": "Logika",
+  "teks": "Semua pegawai yang lembur mendapat bonus.\nAndi tidak mendapat bonus.\nKesimpulan:",
+  "pilihan": [
+   "Andi lembur",
+   "Andi tidak lembur",
+   "Andi mungkin lembur",
+   "Andi pegawai baru",
+   "Tidak dapat disimpulkan"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Modus tollens: jika P maka Q; tidak Q → tidak P."
+ },
+ {
+  "kode": "tku-logika-003",
+  "topik": "Logika",
+  "teks": "Jika hujan, jalan basah.\nJalan basah.\nKesimpulan:",
+  "pilihan": [
+   "Pasti hujan",
+   "Pasti tidak hujan",
+   "Jalan licin",
+   "Hujan deras",
+   "Tidak dapat dipastikan apakah hujan"
+  ],
+  "jawaban": 4,
+  "pembahasan": "Jebakan: Q terjadi tidak membuktikan P. Jalan bisa basah karena disiram."
+ },
+ {
+  "kode": "tku-logika-004",
+  "topik": "Logika",
+  "teks": "Tidak ada kucing yang bisa terbang.\nSemua anggora adalah kucing.\nKesimpulan:",
+  "pilihan": [
+   "Sebagian anggora bisa terbang",
+   "Tidak ada anggora yang bisa terbang",
+   "Semua yang tidak bisa terbang adalah anggora",
+   "Semua kucing adalah anggora",
+   "Tidak dapat disimpulkan"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Anggora termasuk kucing; tidak ada kucing yang terbang, jadi tidak ada anggora yang terbang."
+ },
+ {
+  "kode": "tku-logika-005",
+  "topik": "Logika",
+  "teks": "Jika rajin belajar, maka lulus.\nJika lulus, maka bekerja.\nKesimpulan:",
+  "pilihan": [
+   "Jika bekerja, maka rajin belajar",
+   "Jika rajin belajar, maka bekerja",
+   "Jika tidak lulus, maka tidak bekerja",
+   "Jika tidak rajin belajar, maka tidak bekerja",
+   "Jika bekerja, maka lulus"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Silogisme: P → Q, Q → R, maka P → R. Pilihan lain adalah konvers/invers yang tidak sah."
+ },
+ {
+  "kode": "tku-logika-006",
+  "topik": "Logika",
+  "teks": "Ingkaran dari \"Semua peserta hadir tepat waktu\" adalah ...",
+  "pilihan": [
+   "Semua peserta tidak hadir tepat waktu",
+   "Ada peserta yang tidak hadir tepat waktu",
+   "Tidak ada peserta yang hadir tepat waktu",
+   "Ada peserta yang hadir tepat waktu",
+   "Semua peserta terlambat"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Ingkaran 'semua' adalah 'ada/beberapa ... tidak'."
+ },
+ {
+  "kode": "tku-logika-007",
+  "topik": "Logika",
+  "teks": "Lima orang (A, B, C, D, E) mengantre.\n• E paling depan.\n• A berada di depan B.\n• B tepat di depan D.\n• C berada di belakang D.\nSiapa yang paling belakang?",
+  "pilihan": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Urutan: E, A, B, D, C. Mulai dari info pasti (E paling depan, B tepat di depan D)."
+ },
+ {
+  "kode": "tku-logika-008",
+  "topik": "Logika",
+  "teks": "Rina lebih tinggi dari Sari. Sari lebih tinggi dari Tia. Uli lebih tinggi dari Rina.\nSiapa yang paling tinggi?",
+  "pilihan": [
+   "Rina",
+   "Sari",
+   "Tia",
+   "Uli",
+   "Tidak dapat ditentukan"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Urutan: Uli > Rina > Sari > Tia."
+ },
+ {
+  "kode": "tku-logika-009",
+  "topik": "Logika",
+  "teks": "Hari ini Rabu. 100 hari lagi adalah hari ...",
+  "pilihan": [
+   "Kamis",
+   "Jumat",
+   "Sabtu",
+   "Minggu",
+   "Senin"
+  ],
+  "jawaban": 1,
+  "pembahasan": "100 ÷ 7 = 14 sisa 2. Rabu + 2 hari = Jumat."
+ },
+ {
+  "kode": "tku-logika-010",
+  "topik": "Logika",
+  "teks": "Dari 40 siswa, 25 suka matematika, 20 suka bahasa, dan 8 suka keduanya. Berapa siswa yang tidak suka keduanya?",
+  "pilihan": [
+   "3",
+   "5",
+   "8",
+   "12",
+   "15"
+  ],
+  "jawaban": 0,
+  "pembahasan": "Suka minimal satu = 25 + 20 − 8 = 37. Tidak suka keduanya = 40 − 37 = 3."
+ },
+ {
+  "kode": "tku-logika-011",
+  "topik": "Logika",
+  "teks": "Sudut terkecil antara jarum jam dan jarum menit pada pukul 03.30 adalah ...",
+  "pilihan": [
+   "60°",
+   "75°",
+   "90°",
+   "105°",
+   "120°"
+  ],
+  "jawaban": 1,
+  "pembahasan": "|30 × 3 − 5,5 × 30| = |90 − 165| = 75°. Jarum jam ikut bergeser setengah jalan ke angka 4."
+ },
+ {
+  "kode": "tku-logika-012",
+  "topik": "Logika",
+  "teks": "Semua karyawan IT wajib mengikuti pelatihan.\nSebagian peserta pelatihan mendapat sertifikat.\nKesimpulan:",
+  "pilihan": [
+   "Semua karyawan IT mendapat sertifikat",
+   "Sebagian karyawan IT mendapat sertifikat",
+   "Tidak ada karyawan IT yang mendapat sertifikat",
+   "Semua yang mendapat sertifikat adalah karyawan IT",
+   "Tidak dapat ditarik kesimpulan yang pasti"
+  ],
+  "jawaban": 4,
+  "pembahasan": "Peserta yang mendapat sertifikat belum tentu karyawan IT, jadi tidak ada kesimpulan pasti."
+ }
+]

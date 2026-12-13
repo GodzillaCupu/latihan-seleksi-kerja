@@ -1,0 +1,226 @@
+[
+ {
+  "kode": "tku-numerik-001",
+  "topik": "Numerik",
+  "teks": "2, 6, 12, 20, 30, ...",
+  "pilihan": [
+   "36",
+   "40",
+   "42",
+   "44",
+   "48"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Selisih: 4, 6, 8, 10 → berikutnya +12 → 42."
+ },
+ {
+  "kode": "tku-numerik-002",
+  "topik": "Numerik",
+  "teks": "3, 5, 9, 17, 33, ...",
+  "pilihan": [
+   "49",
+   "57",
+   "63",
+   "65",
+   "66"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Selisih: 2, 4, 8, 16 (dikali 2) → berikutnya +32 → 65."
+ },
+ {
+  "kode": "tku-numerik-003",
+  "topik": "Numerik",
+  "teks": "2, 3, 5, 8, 12, 17, ...",
+  "pilihan": [
+   "21",
+   "22",
+   "23",
+   "24",
+   "25"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Selisih: 1, 2, 3, 4, 5 → berikutnya +6 → 23."
+ },
+ {
+  "kode": "tku-numerik-004",
+  "topik": "Numerik",
+  "teks": "5, 10, 7, 14, 11, 22, ...",
+  "pilihan": [
+   "19",
+   "20",
+   "25",
+   "33",
+   "44"
+  ],
+  "jawaban": 0,
+  "pembahasan": "Operasi bergantian ×2, −3: 22 − 3 = 19."
+ },
+ {
+  "kode": "tku-numerik-005",
+  "topik": "Numerik",
+  "teks": "A, C, F, J, O, ...",
+  "pilihan": [
+   "S",
+   "T",
+   "U",
+   "V",
+   "W"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Posisi huruf: 1, 3, 6, 10, 15 (selisih 2, 3, 4, 5) → 21 = U."
+ },
+ {
+  "kode": "tku-numerik-006",
+  "topik": "Numerik",
+  "teks": "81, 27, 9, 3, ...",
+  "pilihan": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "6"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Tiap suku dibagi 3 → 3 ÷ 3 = 1."
+ },
+ {
+  "kode": "tku-numerik-007",
+  "topik": "Numerik",
+  "teks": "2, 4, 4, 8, 6, 12, 8, ...",
+  "pilihan": [
+   "10",
+   "12",
+   "14",
+   "16",
+   "18"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Dua deret selang-seling. Posisi ganjil: 2, 4, 6, 8. Posisi genap: 4, 8, 12, 16."
+ },
+ {
+  "kode": "tku-numerik-008",
+  "topik": "Numerik",
+  "teks": "15% dari 240 + 25% dari 180 = ...",
+  "pilihan": [
+   "72",
+   "75",
+   "81",
+   "84",
+   "90"
+  ],
+  "jawaban": 2,
+  "pembahasan": "15% × 240 = 36; 25% × 180 = 45; total 81."
+ },
+ {
+  "kode": "tku-numerik-009",
+  "topik": "Numerik",
+  "teks": "√144 + 3² × 2 = ...",
+  "pilihan": [
+   "30",
+   "42",
+   "48",
+   "162",
+   "24"
+  ],
+  "jawaban": 0,
+  "pembahasan": "Kerjakan pangkat/akar dan perkalian dulu: 12 + (9 × 2) = 12 + 18 = 30."
+ },
+ {
+  "kode": "tku-numerik-010",
+  "topik": "Numerik",
+  "teks": "Baju seharga Rp200.000 didiskon 20%, lalu didiskon lagi 10%. Harga akhirnya ...",
+  "pilihan": [
+   "Rp140.000",
+   "Rp144.000",
+   "Rp150.000",
+   "Rp156.000",
+   "Rp160.000"
+  ],
+  "jawaban": 1,
+  "pembahasan": "200.000 × 0,8 = 160.000; × 0,9 = 144.000. Diskon bertingkat bukan dijumlah (bukan 30%)."
+ },
+ {
+  "kode": "tku-numerik-011",
+  "topik": "Numerik",
+  "teks": "A dapat menyelesaikan pekerjaan dalam 6 hari, B dalam 3 hari. Jika bekerja bersama, selesai dalam ... hari.",
+  "pilihan": [
+   "1",
+   "2",
+   "3",
+   "4,5",
+   "9"
+  ],
+  "jawaban": 1,
+  "pembahasan": "1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2 → 2 hari."
+ },
+ {
+  "kode": "tku-numerik-012",
+  "topik": "Numerik",
+  "teks": "Mobil berangkat pukul 07.00 dengan kecepatan rata-rata 60 km/jam. Jarak tempuh 150 km. Mobil tiba pukul ...",
+  "pilihan": [
+   "09.00",
+   "09.15",
+   "09.30",
+   "09.45",
+   "10.00"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Waktu = 150 / 60 = 2,5 jam → 07.00 + 2 jam 30 menit = 09.30."
+ },
+ {
+  "kode": "tku-numerik-013",
+  "topik": "Numerik",
+  "teks": "Rata-rata 5 bilangan adalah 40. Setelah ditambah satu bilangan, rata-ratanya menjadi 42. Bilangan yang ditambahkan adalah ...",
+  "pilihan": [
+   "42",
+   "46",
+   "50",
+   "52",
+   "54"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Total awal 5 × 40 = 200. Total baru 6 × 42 = 252. Bilangan baru = 252 − 200 = 52."
+ },
+ {
+  "kode": "tku-numerik-014",
+  "topik": "Numerik",
+  "teks": "Perbandingan uang A dan B adalah 3 : 5. Jumlah uang keduanya Rp400.000. Uang B adalah ...",
+  "pilihan": [
+   "Rp150.000",
+   "Rp200.000",
+   "Rp240.000",
+   "Rp250.000",
+   "Rp267.000"
+  ],
+  "jawaban": 3,
+  "pembahasan": "B = 5/(3+5) × 400.000 = 5/8 × 400.000 = 250.000."
+ },
+ {
+  "kode": "tku-numerik-015",
+  "topik": "Numerik",
+  "teks": "Penjualan naik dari 80 unit menjadi 100 unit. Persentase kenaikannya ...",
+  "pilihan": [
+   "20%",
+   "22,5%",
+   "25%",
+   "30%",
+   "80%"
+  ],
+  "jawaban": 2,
+  "pembahasan": "(100 − 80) / 80 = 20/80 = 25%. Pembaginya nilai lama."
+ },
+ {
+  "kode": "tku-numerik-016",
+  "topik": "Numerik",
+  "teks": "Jika x + 2y = 10 dan x − y = 1, maka x × y = ...",
+  "pilihan": [
+   "8",
+   "10",
+   "12",
+   "14",
+   "16"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Kurangkan persamaan: 3y = 9 → y = 3, x = 4. x × y = 12."
+ }
+]

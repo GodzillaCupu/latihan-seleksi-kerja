@@ -1,0 +1,21 @@
+node_modules/
+.next/
+out/
+.vercel/
+.env
+.env*.local
+*.log
+.DS_Store
+Thumbs.db
+# database lokal (PGlite)
+.pglite/
+
+# worker pdf.js disalin otomatis oleh scripts/copy-worker.mjs
+apps/moderator/public/pdf.worker.min.mjs
+*.tsbuildinfo
+next-env.d.ts
+
+# e2e
+.e2e/
+playwright-report/
+test-results/

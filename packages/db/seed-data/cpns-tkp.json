@@ -1,0 +1,902 @@
+[
+ {
+  "kode": "tkp-001",
+  "topik": "Pelayanan Publik",
+  "teks": "Menjelang jam istirahat, seorang warga lanjut usia datang ke loket Anda dan kebingungan mengisi formulir. Sikap Anda ...",
+  "pilihan": [
+   "Meminta warga kembali setelah jam istirahat",
+   "Membantu dan menjelaskan cara pengisian sampai selesai, lalu beristirahat",
+   "Memberikan contoh formulir yang sudah terisi agar dicontoh sendiri",
+   "Meminta petugas lain melayani karena sudah waktunya istirahat",
+   "Menyuruh warga meminta bantuan keluarganya"
+  ],
+  "skor": [
+   1,
+   5,
+   3,
+   4,
+   2
+  ],
+  "pembahasan": "Orientasi pelayanan: menuntaskan kebutuhan warga, terutama kelompok rentan, meski mengorbankan sedikit waktu pribadi."
+ },
+ {
+  "kode": "tkp-002",
+  "topik": "Pelayanan Publik",
+  "teks": "Seorang warga marah karena antrean panjang dan sistem sedang lambat. Anda ...",
+  "pilihan": [
+   "Membalas dengan nada tinggi agar warga diam",
+   "Mengabaikan dan terus bekerja",
+   "Meminta maaf, menjelaskan kendala dengan tenang, dan memberi perkiraan waktu layanan",
+   "Meminta satpam menenangkan warga tersebut",
+   "Menyarankan warga datang lagi besok"
+  ],
+  "skor": [
+   1,
+   2,
+   5,
+   3,
+   4
+  ],
+  "pembahasan": "Empati, komunikasi yang tenang, dan informasi yang jelas adalah inti pelayanan prima."
+ },
+ {
+  "kode": "tkp-003",
+  "topik": "Pelayanan Publik",
+  "teks": "Kerabat Anda meminta didahulukan dalam antrean layanan di kantor Anda. Anda ...",
+  "pilihan": [
+   "Mendahulukannya karena keluarga",
+   "Menolak dengan sopan dan memintanya mengantre sesuai nomor",
+   "Memprosesnya diam-diam di luar jam layanan",
+   "Meminta rekan lain yang mendahulukannya",
+   "Menyuruhnya datang lebih pagi besok tanpa menjelaskan aturan"
+  ],
+  "skor": [
+   1,
+   5,
+   2,
+   3,
+   4
+  ],
+  "pembahasan": "Pelayanan publik harus adil dan tidak diskriminatif, termasuk kepada keluarga sendiri."
+ },
+ {
+  "kode": "tkp-004",
+  "topik": "Pelayanan Publik",
+  "teks": "Anda menerima keluhan bahwa informasi persyaratan layanan di situs instansi sudah tidak sesuai. Anda ...",
+  "pilihan": [
+   "Melaporkan dan mengusulkan pembaruan kepada pengelola situs, sambil menjelaskan persyaratan terbaru kepada pelapor",
+   "Membiarkannya karena bukan tugas Anda",
+   "Menjelaskan persyaratan terbaru kepada pelapor saja",
+   "Menyarankan warga bertanya langsung ke kantor",
+   "Mencatat keluhan untuk dibahas di rapat tahunan"
+  ],
+  "skor": [
+   5,
+   1,
+   3,
+   2,
+   4
+  ],
+  "pembahasan": "Menyelesaikan masalah individual sekaligus memperbaiki akar masalahnya agar warga lain tidak mengalami hal yang sama."
+ },
+ {
+  "kode": "tkp-005",
+  "topik": "Pelayanan Publik",
+  "teks": "Seorang pemohon memberi amplop berisi uang sebagai \"tanda terima kasih\" setelah dilayani. Anda ...",
+  "pilihan": [
+   "Menerima karena layanan sudah selesai",
+   "Menolak dengan sopan dan menjelaskan bahwa layanan tidak dipungut biaya tambahan",
+   "Menerima lalu membagi dengan rekan kerja",
+   "Menerima dan melaporkannya nanti kalau sempat",
+   "Menolak dengan marah di depan pemohon lain"
+  ],
+  "skor": [
+   2,
+   5,
+   1,
+   3,
+   4
+  ],
+  "pembahasan": "Gratifikasi terkait jabatan harus ditolak. Penolakan tetap disampaikan dengan sopan."
+ },
+ {
+  "kode": "tkp-006",
+  "topik": "Pelayanan Publik",
+  "teks": "Warga penyandang disabilitas kesulitan mengakses ruang layanan di lantai dua. Anda ...",
+  "pilihan": [
+   "Memintanya datang bersama pendamping lain kali",
+   "Turun dan melayaninya di lantai satu, lalu mengusulkan perbaikan akses",
+   "Mengarahkannya menggunakan tangga pelan-pelan",
+   "Meminta satpam mengantarkan berkas ke atas",
+   "Menyampaikan bahwa gedung memang belum ramah disabilitas"
+  ],
+  "skor": [
+   1,
+   5,
+   2,
+   4,
+   3
+  ],
+  "pembahasan": "Pelayanan inklusif: menyesuaikan cara layanan dan mendorong perbaikan fasilitas."
+ },
+ {
+  "kode": "tkp-007",
+  "topik": "Pelayanan Publik",
+  "teks": "Anda menyadari telah salah memasukkan data seorang pemohon yang dokumennya sudah terbit. Anda ...",
+  "pilihan": [
+   "Diam saja karena belum ada yang komplain",
+   "Segera menghubungi pemohon, meminta maaf, dan memproses perbaikan",
+   "Menunggu pemohon datang komplain",
+   "Menyalahkan sistem aplikasi",
+   "Meminta rekan memperbaikinya diam-diam"
+  ],
+  "skor": [
+   1,
+   5,
+   3,
+   2,
+   4
+  ],
+  "pembahasan": "Akuntabel: mengakui kesalahan dan memperbaikinya secara proaktif."
+ },
+ {
+  "kode": "tkp-008",
+  "topik": "Pelayanan Publik",
+  "teks": "Instansi Anda meluncurkan layanan daring, tetapi banyak warga belum memahaminya. Anda ...",
+  "pilihan": [
+   "Membiarkan warga belajar sendiri",
+   "Membuat panduan sederhana dan mendampingi warga yang kesulitan",
+   "Menyarankan warga tetap memakai layanan manual",
+   "Menyalahkan warga yang tidak melek teknologi",
+   "Hanya menempel pengumuman di papan informasi"
+  ],
+  "skor": [
+   2,
+   5,
+   4,
+   1,
+   3
+  ],
+  "pembahasan": "Inovasi layanan perlu disertai edukasi dan pendampingan agar benar-benar dimanfaatkan."
+ },
+ {
+  "kode": "tkp-009",
+  "topik": "Jejaring Kerja",
+  "teks": "Anda dipindahkan ke unit baru yang belum Anda kenal. Langkah pertama Anda ...",
+  "pilihan": [
+   "Menunggu rekan kerja menyapa lebih dulu",
+   "Memperkenalkan diri dan aktif mempelajari tugas serta budaya kerja unit",
+   "Bekerja sendiri agar tidak merepotkan",
+   "Hanya berinteraksi dengan atasan",
+   "Mencari rekan dari unit lama untuk bertanya"
+  ],
+  "skor": [
+   2,
+   5,
+   1,
+   3,
+   4
+  ],
+  "pembahasan": "Membangun jejaring dimulai dengan inisiatif dan keterbukaan terhadap lingkungan baru."
+ },
+ {
+  "kode": "tkp-010",
+  "topik": "Jejaring Kerja",
+  "teks": "Program Anda membutuhkan data dari instansi lain yang prosesnya biasanya lama. Anda ...",
+  "pilihan": [
+   "Menunggu sampai data dikirim",
+   "Mengirim surat resmi dan menjalin komunikasi langsung dengan pengelola data di instansi tersebut",
+   "Memakai data perkiraan sendiri",
+   "Meminta atasan yang mengurus",
+   "Menunda program"
+  ],
+  "skor": [
+   3,
+   5,
+   1,
+   4,
+   2
+  ],
+  "pembahasan": "Kolaborasi antarinstansi lebih efektif dengan jalur resmi yang didukung komunikasi personal yang baik."
+ },
+ {
+  "kode": "tkp-011",
+  "topik": "Jejaring Kerja",
+  "teks": "Dalam tim, seorang rekan sering tidak menyelesaikan bagiannya sehingga pekerjaan tim terhambat. Anda ...",
+  "pilihan": [
+   "Mengerjakan semua bagiannya diam-diam",
+   "Melaporkannya langsung ke atasan",
+   "Berbicara empat mata untuk memahami kendalanya dan menawarkan bantuan",
+   "Membiarkannya",
+   "Menyindirnya di grup percakapan"
+  ],
+  "skor": [
+   3,
+   4,
+   5,
+   2,
+   1
+  ],
+  "pembahasan": "Selesaikan dulu secara langsung dan konstruktif; eskalasi ke atasan bila tidak ada perubahan."
+ },
+ {
+  "kode": "tkp-012",
+  "topik": "Jejaring Kerja",
+  "teks": "Anda diminta bekerja sama dengan rekan yang pernah berselisih dengan Anda. Anda ...",
+  "pilihan": [
+   "Meminta diganti dengan rekan lain",
+   "Bekerja secara profesional dan fokus pada tujuan bersama",
+   "Bekerja seminimal mungkin dengannya",
+   "Menerima tetapi berkomunikasi lewat perantara",
+   "Menolak tugas tersebut"
+  ],
+  "skor": [
+   2,
+   5,
+   3,
+   4,
+   1
+  ],
+  "pembahasan": "Profesionalisme berarti mengesampingkan masalah pribadi demi tujuan organisasi."
+ },
+ {
+  "kode": "tkp-013",
+  "topik": "Jejaring Kerja",
+  "teks": "Anda punya keahlian tertentu yang dibutuhkan unit lain, tetapi pekerjaan Anda sendiri cukup padat. Anda ...",
+  "pilihan": [
+   "Menolak karena sibuk",
+   "Membantu setelah mengatur prioritas dan berkoordinasi dengan atasan",
+   "Membantu dan menunda pekerjaan sendiri",
+   "Memberi materi bacaan saja",
+   "Membantu jika ada imbalan"
+  ],
+  "skor": [
+   2,
+   5,
+   3,
+   4,
+   1
+  ],
+  "pembahasan": "Kolaboratif tanpa mengorbankan tanggung jawab utama: atur prioritas dan koordinasikan."
+ },
+ {
+  "kode": "tkp-014",
+  "topik": "Jejaring Kerja",
+  "teks": "Di rapat koordinasi, pendapat Anda ditolak oleh mayoritas peserta. Anda ...",
+  "pilihan": [
+   "Menerima keputusan dan ikut melaksanakannya dengan sungguh-sungguh",
+   "Tetap memaksakan pendapat",
+   "Diam tetapi tidak mendukung pelaksanaan",
+   "Keluar dari rapat",
+   "Menerima tetapi mengeluh kepada rekan lain"
+  ],
+  "skor": [
+   5,
+   3,
+   2,
+   1,
+   4
+  ],
+  "pembahasan": "Menghormati keputusan bersama dan berkomitmen melaksanakannya."
+ },
+ {
+  "kode": "tkp-015",
+  "topik": "Jejaring Kerja",
+  "teks": "Anda diundang ke forum komunitas profesi di luar jam kerja. Sikap Anda ...",
+  "pilihan": [
+   "Hadir dan aktif berbagi serta belajar dari peserta lain",
+   "Tidak hadir karena di luar jam kerja",
+   "Hadir sebentar untuk absen",
+   "Hadir jika diwajibkan atasan",
+   "Menitipkan salam lewat rekan"
+  ],
+  "skor": [
+   5,
+   2,
+   3,
+   4,
+   1
+  ],
+  "pembahasan": "Jejaring profesional memperluas wawasan dan peluang kolaborasi."
+ },
+ {
+  "kode": "tkp-016",
+  "topik": "Sosial Budaya",
+  "teks": "Anda ditempatkan di daerah dengan adat dan bahasa yang berbeda dari daerah asal Anda. Anda ...",
+  "pilihan": [
+   "Meminta pindah ke daerah asal",
+   "Mempelajari dan menghormati adat setempat serta belajar bahasa daerahnya",
+   "Bergaul hanya dengan sesama pendatang",
+   "Menjalankan tugas tanpa peduli lingkungan",
+   "Mengikuti adat setempat hanya saat diminta"
+  ],
+  "skor": [
+   1,
+   5,
+   3,
+   2,
+   4
+  ],
+  "pembahasan": "Adaptasi dan penghargaan terhadap keragaman budaya."
+ },
+ {
+  "kode": "tkp-017",
+  "topik": "Sosial Budaya",
+  "teks": "Rekan kerja Anda sering bercanda dengan menyinggung suku tertentu. Anda ...",
+  "pilihan": [
+   "Ikut tertawa agar suasana cair",
+   "Menegurnya secara baik-baik bahwa candaan itu bisa menyakiti orang lain",
+   "Diam saja",
+   "Melaporkannya ke media sosial",
+   "Menjauhinya"
+  ],
+  "skor": [
+   1,
+   5,
+   3,
+   2,
+   4
+  ],
+  "pembahasan": "Menjaga kerukunan dengan menegur secara santun, bukan membiarkan atau mempermalukan."
+ },
+ {
+  "kode": "tkp-018",
+  "topik": "Sosial Budaya",
+  "teks": "Warga di lingkungan rumah Anda mengadakan kerja bakti pada hari libur. Anda ...",
+  "pilihan": [
+   "Ikut berpartisipasi",
+   "Membayar orang lain untuk menggantikan",
+   "Tidak ikut karena lelah bekerja",
+   "Ikut jika ketua RT mengajak langsung",
+   "Memberi konsumsi tetapi tidak ikut"
+  ],
+  "skor": [
+   5,
+   3,
+   1,
+   2,
+   4
+  ],
+  "pembahasan": "Kepedulian sosial dan gotong royong."
+ },
+ {
+  "kode": "tkp-019",
+  "topik": "Sosial Budaya",
+  "teks": "Dalam tim Anda ada anggota dengan latar belakang agama berbeda yang sedang menjalankan ibadah puasa. Anda ...",
+  "pilihan": [
+   "Tetap mengadakan rapat makan siang seperti biasa",
+   "Menyesuaikan jadwal dan menjaga sikap untuk menghormatinya",
+   "Tidak peduli karena itu urusan pribadi",
+   "Memintanya tidak ikut rapat",
+   "Menyesuaikan jika dia meminta"
+  ],
+  "skor": [
+   2,
+   5,
+   3,
+   1,
+   4
+  ],
+  "pembahasan": "Toleransi aktif: menghormati tanpa harus diminta."
+ },
+ {
+  "kode": "tkp-020",
+  "topik": "Sosial Budaya",
+  "teks": "Masyarakat tempat Anda bertugas menolak sebuah program pemerintah karena dianggap bertentangan dengan kebiasaan setempat. Anda ...",
+  "pilihan": [
+   "Memaksakan program karena sudah ditetapkan",
+   "Membatalkan program",
+   "Berdialog dengan tokoh masyarakat untuk mencari cara pelaksanaan yang sesuai konteks setempat",
+   "Melaporkan warga ke aparat",
+   "Menunda tanpa batas waktu"
+  ],
+  "skor": [
+   3,
+   2,
+   5,
+   1,
+   4
+  ],
+  "pembahasan": "Pendekatan dialogis dan kearifan lokal membuat program diterima tanpa kehilangan tujuannya."
+ },
+ {
+  "kode": "tkp-021",
+  "topik": "Sosial Budaya",
+  "teks": "Tetangga Anda yang kurang mampu sedang sakit dan tidak ada yang mengantar ke puskesmas. Anda ...",
+  "pilihan": [
+   "Mengantarnya atau mencarikan bantuan transportasi",
+   "Mendoakan saja",
+   "Memberi tahu ketua RT",
+   "Menunggu keluarganya datang",
+   "Memberi uang tanpa membantu lebih lanjut"
+  ],
+  "skor": [
+   5,
+   1,
+   3,
+   2,
+   4
+  ],
+  "pembahasan": "Kepedulian sosial ditunjukkan lewat tindakan nyata."
+ },
+ {
+  "kode": "tkp-022",
+  "topik": "Sosial Budaya",
+  "teks": "Anda menjadi ketua panitia acara kantor yang anggotanya berasal dari berbagai daerah. Anda ...",
+  "pilihan": [
+   "Menunjuk orang dari daerah yang sama dengan Anda agar mudah berkoordinasi",
+   "Membagi tugas berdasarkan kemampuan dan memberi ruang setiap anggota berpendapat",
+   "Mengerjakan sebagian besar tugas sendiri",
+   "Menyerahkan semua keputusan kepada anggota senior",
+   "Membagi tugas secara acak"
+  ],
+  "skor": [
+   1,
+   5,
+   2,
+   4,
+   3
+  ],
+  "pembahasan": "Inklusif dan objektif: tugas berdasarkan kompetensi, bukan kedekatan."
+ },
+ {
+  "kode": "tkp-023",
+  "topik": "TIK",
+  "teks": "Kantor Anda menerapkan aplikasi persuratan elektronik baru. Anda belum terbiasa. Anda ...",
+  "pilihan": [
+   "Tetap memakai cara manual",
+   "Mempelajari panduan dan bertanya kepada admin atau rekan yang sudah mahir",
+   "Meminta rekan mengerjakan bagian Anda",
+   "Menunggu pelatihan resmi",
+   "Mengeluhkan aplikasi baru ke atasan"
+  ],
+  "skor": [
+   2,
+   5,
+   3,
+   4,
+   1
+  ],
+  "pembahasan": "Adaptif terhadap teknologi: proaktif belajar."
+ },
+ {
+  "kode": "tkp-024",
+  "topik": "TIK",
+  "teks": "Anda menerima pesan berantai di grup kantor yang berisi informasi mengejutkan tetapi belum jelas sumbernya. Anda ...",
+  "pilihan": [
+   "Meneruskannya agar semua waspada",
+   "Mengecek kebenarannya dari sumber resmi sebelum menanggapi atau menyebarkan",
+   "Mengabaikannya",
+   "Menghapusnya",
+   "Bertanya di grup apakah ini benar"
+  ],
+  "skor": [
+   1,
+   5,
+   3,
+   2,
+   4
+  ],
+  "pembahasan": "Literasi digital: verifikasi sebelum membagikan informasi."
+ },
+ {
+  "kode": "tkp-025",
+  "topik": "TIK",
+  "teks": "Rekan meminta kata sandi akun aplikasi kepegawaian Anda karena akunnya terkunci. Anda ...",
+  "pilihan": [
+   "Memberikannya karena ia rekan dekat",
+   "Menolak dan membantunya menghubungi admin untuk membuka akunnya",
+   "Memberikannya lalu segera mengganti kata sandi",
+   "Mengerjakan tugasnya memakai akun Anda",
+   "Menolak tanpa membantu"
+  ],
+  "skor": [
+   1,
+   5,
+   2,
+   3,
+   4
+  ],
+  "pembahasan": "Keamanan informasi: kredensial bersifat pribadi; bantu lewat jalur yang benar."
+ },
+ {
+  "kode": "tkp-026",
+  "topik": "TIK",
+  "teks": "Anda menemukan cara mengotomatisasi pekerjaan rutin unit memakai spreadsheet sehingga waktu kerja jauh lebih singkat. Anda ...",
+  "pilihan": [
+   "Memakainya sendiri saja",
+   "Membagikan cara tersebut dan melatih rekan satu unit",
+   "Merahasiakannya agar terlihat lebih produktif",
+   "Menunggu atasan bertanya",
+   "Mengusulkannya tanpa contoh"
+  ],
+  "skor": [
+   3,
+   5,
+   1,
+   2,
+   4
+  ],
+  "pembahasan": "Memanfaatkan TIK untuk efisiensi dan berbagi pengetahuan."
+ },
+ {
+  "kode": "tkp-027",
+  "topik": "TIK",
+  "teks": "Anda menerima surel yang tampak dari bank, meminta Anda mengklik tautan untuk memperbarui data. Anda ...",
+  "pilihan": [
+   "Mengklik tautan dan mengisi data",
+   "Tidak mengklik, memverifikasi lewat kanal resmi bank, dan melaporkannya ke tim TI",
+   "Meneruskannya ke rekan untuk ditanyakan",
+   "Membalas surel untuk bertanya",
+   "Menghapusnya saja"
+  ],
+  "skor": [
+   1,
+   5,
+   3,
+   2,
+   4
+  ],
+  "pembahasan": "Waspada phishing: jangan klik, verifikasi, dan laporkan agar orang lain terlindungi."
+ },
+ {
+  "kode": "tkp-028",
+  "topik": "TIK",
+  "teks": "Atasan meminta laporan disajikan dalam bentuk dasbor digital, padahal Anda belum pernah membuatnya. Anda ...",
+  "pilihan": [
+   "Menolak karena bukan keahlian Anda",
+   "Mempelajari tutorial dan mencoba membuatnya, lalu meminta masukan",
+   "Meminta rekan membuatkan",
+   "Menyerahkan laporan dalam format lama",
+   "Meminta waktu tanpa batas"
+  ],
+  "skor": [
+   1,
+   5,
+   4,
+   3,
+   2
+  ],
+  "pembahasan": "Kemauan belajar teknologi baru untuk menjawab kebutuhan organisasi."
+ },
+ {
+  "kode": "tkp-029",
+  "topik": "TIK",
+  "teks": "Anda melihat rekan mengunggah foto dokumen internal yang bersifat rahasia ke media sosial. Anda ...",
+  "pilihan": [
+   "Membiarkannya",
+   "Mengingatkannya untuk segera menghapus dan menjelaskan risikonya",
+   "Ikut menyukai unggahannya",
+   "Langsung melapor ke atasan tanpa memberi tahu",
+   "Menyimpan tangkapan layar sebagai bukti saja"
+  ],
+  "skor": [
+   2,
+   5,
+   1,
+   4,
+   3
+  ],
+  "pembahasan": "Menjaga kerahasiaan informasi negara dan mengingatkan rekan secara langsung terlebih dahulu."
+ },
+ {
+  "kode": "tkp-030",
+  "topik": "Profesionalisme",
+  "teks": "Anda mendapat tugas mendesak menjelang jam pulang, padahal sudah ada janji pribadi. Anda ...",
+  "pilihan": [
+   "Menolak tugas",
+   "Menyelesaikan tugas dan menjadwal ulang janji pribadi",
+   "Mengerjakan asal jadi agar cepat",
+   "Menyerahkan tugas ke rekan tanpa izin atasan",
+   "Mengerjakannya besok pagi"
+  ],
+  "skor": [
+   1,
+   5,
+   3,
+   2,
+   4
+  ],
+  "pembahasan": "Mendahulukan kepentingan organisasi yang mendesak dengan tetap bertanggung jawab."
+ },
+ {
+  "kode": "tkp-031",
+  "topik": "Profesionalisme",
+  "teks": "Atasan memberikan kritik keras terhadap hasil kerja Anda di depan rekan-rekan. Anda ...",
+  "pilihan": [
+   "Membalas kritik di tempat",
+   "Menerima, mencatat masukan, dan memperbaiki pekerjaan",
+   "Diam lalu mengeluh ke rekan",
+   "Meminta pindah unit",
+   "Menerima tetapi tidak mengubah apa pun"
+  ],
+  "skor": [
+   1,
+   5,
+   3,
+   2,
+   4
+  ],
+  "pembahasan": "Terbuka terhadap kritik dan fokus pada perbaikan."
+ },
+ {
+  "kode": "tkp-032",
+  "topik": "Profesionalisme",
+  "teks": "Anda diberi target kerja yang menurut Anda terlalu tinggi. Anda ...",
+  "pilihan": [
+   "Menerima dan menyusun rencana kerja, serta mendiskusikan kebutuhan sumber daya dengan atasan",
+   "Menolak target",
+   "Menerima tetapi bekerja seperti biasa",
+   "Mengeluh kepada rekan",
+   "Menurunkan target sendiri"
+  ],
+  "skor": [
+   5,
+   2,
+   4,
+   3,
+   1
+  ],
+  "pembahasan": "Berorientasi hasil: menerima tantangan dengan perencanaan dan komunikasi yang baik."
+ },
+ {
+  "kode": "tkp-033",
+  "topik": "Profesionalisme",
+  "teks": "Anda menyadari ada pelatihan yang dapat meningkatkan kompetensi Anda, tetapi biayanya ditanggung sendiri. Anda ...",
+  "pilihan": [
+   "Mengikuti jika mampu, atau mencari alternatif belajar gratis yang setara",
+   "Menunggu dikirim instansi",
+   "Tidak mengikuti karena bukan kewajiban",
+   "Mengikuti jika ada teman",
+   "Meminta instansi membiayai sebagai syarat"
+  ],
+  "skor": [
+   5,
+   4,
+   1,
+   3,
+   2
+  ],
+  "pembahasan": "Pengembangan diri berkelanjutan atas inisiatif sendiri."
+ },
+ {
+  "kode": "tkp-034",
+  "topik": "Profesionalisme",
+  "teks": "Atasan meminta Anda mengubah angka laporan agar target terlihat tercapai. Anda ...",
+  "pilihan": [
+   "Menuruti karena perintah atasan",
+   "Menolak dengan sopan, menjelaskan risikonya, dan menyajikan data apa adanya beserta penjelasan",
+   "Menuruti tetapi menyimpan data asli",
+   "Melaporkan langsung ke media",
+   "Meminta rekan yang mengubahnya"
+  ],
+  "skor": [
+   2,
+   5,
+   4,
+   3,
+   1
+  ],
+  "pembahasan": "Integritas dan akuntabilitas di atas loyalitas personal; komunikasikan dengan santun."
+ },
+ {
+  "kode": "tkp-035",
+  "topik": "Profesionalisme",
+  "teks": "Pekerjaan Anda sudah selesai sebelum tenggat. Anda ...",
+  "pilihan": [
+   "Bersantai sampai jam pulang",
+   "Memeriksa ulang kualitasnya, lalu menawarkan bantuan atau mengerjakan tugas berikutnya",
+   "Pulang lebih awal",
+   "Menunggu tugas dari atasan",
+   "Mengerjakan urusan pribadi"
+  ],
+  "skor": [
+   3,
+   5,
+   1,
+   4,
+   2
+  ],
+  "pembahasan": "Inisiatif dan memastikan kualitas kerja."
+ },
+ {
+  "kode": "tkp-036",
+  "topik": "Profesionalisme",
+  "teks": "Anda membuat kesalahan yang menyebabkan keterlambatan proyek tim. Anda ...",
+  "pilihan": [
+   "Menyalahkan kondisi",
+   "Mengakui kesalahan, meminta maaf, dan mengusulkan langkah perbaikan",
+   "Diam berharap tidak ada yang tahu",
+   "Menyalahkan rekan",
+   "Mengakui jika ditanya"
+  ],
+  "skor": [
+   3,
+   5,
+   2,
+   1,
+   4
+  ],
+  "pembahasan": "Bertanggung jawab atas kesalahan dan fokus pada solusi."
+ },
+ {
+  "kode": "tkp-037",
+  "topik": "Profesionalisme",
+  "teks": "Anda ditugaskan pada pekerjaan yang tidak sesuai latar belakang pendidikan Anda. Anda ...",
+  "pilihan": [
+   "Menolak penugasan",
+   "Menerima dan mempelajari hal yang diperlukan agar bisa bekerja dengan baik",
+   "Menerima dengan setengah hati",
+   "Meminta pindah setelah sebulan",
+   "Mengerjakan sebisanya tanpa belajar"
+  ],
+  "skor": [
+   1,
+   5,
+   4,
+   2,
+   3
+  ],
+  "pembahasan": "Adaptif dan siap ditempatkan sesuai kebutuhan organisasi."
+ },
+ {
+  "kode": "tkp-038",
+  "topik": "Profesionalisme",
+  "teks": "Rekan kerja sering datang terlambat dan Anda diminta mengisi daftar hadirnya. Anda ...",
+  "pilihan": [
+   "Mengisinya karena solidaritas",
+   "Menolak dan mengingatkannya untuk datang tepat waktu",
+   "Mengisinya sesekali saja",
+   "Melaporkannya ke atasan tanpa bicara dengannya",
+   "Membiarkan tanpa komentar"
+  ],
+  "skor": [
+   1,
+   5,
+   2,
+   4,
+   3
+  ],
+  "pembahasan": "Jujur dan disiplin; tidak memanipulasi kehadiran."
+ },
+ {
+  "kode": "tkp-039",
+  "topik": "Anti Radikalisme",
+  "teks": "Anda diajak bergabung ke grup diskusi yang mengajarkan bahwa pemerintah yang sah harus diganti dengan sistem lain melalui kekerasan. Anda ...",
+  "pilihan": [
+   "Bergabung untuk mengetahui isinya",
+   "Menolak, keluar, dan melaporkannya ke pihak berwenang",
+   "Menolak tanpa melakukan apa pun",
+   "Bergabung tetapi pasif",
+   "Mengajak teman lain untuk ikut melihat"
+  ],
+  "skor": [
+   3,
+   5,
+   4,
+   2,
+   1
+  ],
+  "pembahasan": "Menolak paham yang bertentangan dengan Pancasila dan melaporkannya ke pihak berwenang."
+ },
+ {
+  "kode": "tkp-040",
+  "topik": "Anti Radikalisme",
+  "teks": "Seorang kenalan menyebarkan konten yang menganggap kelompok agama lain sesat dan pantas dimusuhi. Anda ...",
+  "pilihan": [
+   "Ikut membagikan",
+   "Mengingatkannya dengan bijak dan tidak ikut menyebarkan, serta melaporkan konten ke platform",
+   "Diam saja",
+   "Membalas dengan kata-kata kasar",
+   "Memblokirnya"
+  ],
+  "skor": [
+   1,
+   5,
+   3,
+   2,
+   4
+  ],
+  "pembahasan": "Mencegah penyebaran intoleransi dengan cara yang santun dan melaporkan konten."
+ },
+ {
+  "kode": "tkp-041",
+  "topik": "Anti Radikalisme",
+  "teks": "Menurut Anda, cara terbaik menyikapi perbedaan pandangan politik di lingkungan kerja adalah ...",
+  "pilihan": [
+   "Menghindari bekerja sama dengan yang berbeda pandangan",
+   "Menghormati perbedaan dan menjaga netralitas sebagai ASN",
+   "Berdebat sampai ada yang menang",
+   "Mengajak rekan memilih calon tertentu",
+   "Membentuk kelompok yang sepandangan"
+  ],
+  "skor": [
+   4,
+   5,
+   2,
+   1,
+   3
+  ],
+  "pembahasan": "ASN wajib netral dan menjaga persatuan di tempat kerja."
+ },
+ {
+  "kode": "tkp-042",
+  "topik": "Anti Radikalisme",
+  "teks": "Anda melihat poster di lingkungan kantor yang mengajak menolak Pancasila sebagai dasar negara. Anda ...",
+  "pilihan": [
+   "Membiarkannya",
+   "Mencopotnya dan melaporkannya ke atasan atau pihak keamanan",
+   "Memotretnya untuk diunggah ke media sosial",
+   "Bertanya kepada rekan siapa yang memasangnya",
+   "Menutupinya dengan kertas lain"
+  ],
+  "skor": [
+   1,
+   5,
+   2,
+   4,
+   3
+  ],
+  "pembahasan": "Tindakan cepat dan pelaporan melalui jalur resmi."
+ },
+ {
+  "kode": "tkp-043",
+  "topik": "Anti Radikalisme",
+  "teks": "Anggota keluarga Anda mulai menunjukkan sikap menutup diri dan menganggap orang di luar kelompoknya musuh. Anda ...",
+  "pilihan": [
+   "Menjauhinya",
+   "Mengajaknya berdialog dengan sabar dan melibatkan tokoh agama atau ahli yang moderat",
+   "Memarahinya",
+   "Membiarkan karena itu haknya",
+   "Langsung melaporkannya ke polisi"
+  ],
+  "skor": [
+   3,
+   5,
+   2,
+   1,
+   4
+  ],
+  "pembahasan": "Pencegahan dini lewat pendekatan dialog dan dukungan tokoh moderat."
+ },
+ {
+  "kode": "tkp-044",
+  "topik": "Anti Radikalisme",
+  "teks": "Dalam pengajian/ibadah, penceramah mengajak jamaah tidak menghormati simbol negara. Anda ...",
+  "pilihan": [
+   "Mengikuti ajakan tersebut",
+   "Tidak mengikutinya dan menyampaikan keberatan kepada pengurus tempat ibadah",
+   "Diam dan tidak datang lagi",
+   "Merekam dan menyebarkan videonya",
+   "Berdebat dengan penceramah di tempat"
+  ],
+  "skor": [
+   1,
+   5,
+   4,
+   2,
+   3
+  ],
+  "pembahasan": "Menjaga sikap kebangsaan dan menyampaikan keberatan melalui jalur yang tepat."
+ },
+ {
+  "kode": "tkp-045",
+  "topik": "Anti Radikalisme",
+  "teks": "Anda diminta menjadi narasumber tentang wawasan kebangsaan bagi pemuda di lingkungan Anda. Anda ...",
+  "pilihan": [
+   "Menolak karena tidak percaya diri",
+   "Menerima dan menyiapkan materi yang menarik serta relevan dengan anak muda",
+   "Menerima tetapi membacakan materi apa adanya",
+   "Meminta orang lain yang menggantikan",
+   "Menerima jika dibayar"
+  ],
+  "skor": [
+   1,
+   5,
+   4,
+   3,
+   2
+  ],
+  "pembahasan": "Berperan aktif menanamkan nilai kebangsaan."
+ }
+]
