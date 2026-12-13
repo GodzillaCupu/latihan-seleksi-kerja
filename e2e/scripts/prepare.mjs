@@ -42,6 +42,7 @@ else {
   // varian dengan tombol Saweria (NEXT_PUBLIC_* ditanam saat build) -> disalin ke .e2e/web-saweria
   run(process.execPath, [NEXT, "build"], { cwd: path.join(ROOT, "apps/web"), env: { PGLITE_DIR: db("web"), NEXT_PUBLIC_SAWERIA_URL: "https://saweria.co/e2e-test", NEXT_PUBLIC_SAWERIA_QR: "/saweria-qr.png" } });
   const sal = path.join(E2E, "web-saweria");
+  rmSync(path.join(sal, ".next"), { recursive: true, force: true }); // buang route-cache build lama
   mkdirSync(sal, { recursive: true });
   // symlink paket eksternal (pglite) didereferensi; cache dan folder dev tidak perlu
   cpSync(path.join(ROOT, "apps/web/.next"), path.join(sal, ".next"), { recursive: true, dereference: true, filter: (src) => !/[\\/]\.next[\\/](dev|cache)([\\/]|$)/.test(src) });
