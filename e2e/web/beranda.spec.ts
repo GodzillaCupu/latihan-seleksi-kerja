@@ -106,19 +106,21 @@ test.describe("donasi Saweria", () => {
     await expect(page.getByRole("img", { name: "Kode QR Saweria GodzillaCupu" })).toBeHidden();
   });
   test("halaman hasil: pemicu membuka dialog", async ({ page }) => {
-    page.on("dialog", (x) => x.accept());
     await page.goto(base + "/e2e-mini/kurang");
     await page.getByTestId("mulai-simulasi").click();
+    await page.getByTestId("konfirmasi-ok").click();
     await page.getByTestId("btn-akhiri").click();
+    await page.getByTestId("konfirmasi-ok").click();
     await page.getByTestId("donasi-hasil").click();
     await expect(page.getByTestId("donasi-dialog-hasil")).toBeVisible();
     await expect(page.getByTestId("donasi-dialog-hasil").getByTestId("donasi-link")).toHaveAttribute("href", "https://saweria.co/e2e-test");
   });
   test("tidak ada pemicu donasi di hasil saat env kosong", async ({ page }) => {
-    page.on("dialog", (x) => x.accept());
     await page.goto("/e2e-mini/kurang");
     await page.getByTestId("mulai-simulasi").click();
+    await page.getByTestId("konfirmasi-ok").click();
     await page.getByTestId("btn-akhiri").click();
+    await page.getByTestId("konfirmasi-ok").click();
     await expect(page.getByTestId("skor-total")).toBeVisible();
     await expect(page.getByTestId("donasi-hasil")).toHaveCount(0);
   });

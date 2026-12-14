@@ -1,6 +1,6 @@
 "use client";
 import { DonasiDialog } from "@/components/DonasiDialog";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
 import {
   HURUF, acak, apakahBenar, formatWaktu, hitungHasil, indeksKunci, maksSoal, skorSoal, susunSimulasi,
   type BagianKonfig, type HasilSesi, type SoalLatihan,
@@ -21,6 +21,7 @@ interface Sesi {
 }
 interface SesiTersimpan { ids: number[]; idx: number; jawab: (number | null)[]; ragu: boolean[]; mulai: number; endAt: number; penuh: boolean; judul: string }
 interface Riwayat { tgl: string; skor: Record<string, number>; total: number; lulus: boolean | null }
+interface Konfirmasi { judul: string; pesan: string; labelOk: string; labelBatal?: string; bahaya?: boolean; aksi: () => void }
 type Layar = { t: "menu" } | { t: "setup"; bagianId: number } | { t: "sesi" } | { t: "hasil"; hasil: HasilSesi; waktuHabis: boolean; durasi: string };
 
 const simpan = {
@@ -39,9 +40,19 @@ export function PaketApp({ data }: { data: DataPaket }) {
   const [pengumuman, setPengumuman] = useState("");
   const diumumkan = useRef<Set<number>>(new Set());
   const [riwayat, setRiwayat] = useState<Riwayat[]>([]);
+  const [konfirmasi, setKonfirmasi] = useState<Konfirmasi | null>(null);
+  const dialogRef = useRef<HTMLDialogElement>(null);
+  const konfirmasiJudulId = useId();
   const selesaiRef = useRef<(habis: boolean) => void>(() => {});
 
   useEffect(() => { setRiwayat(simpan.get<Riwayat[]>(kunciRiwayat, [])); }, [kunciRiwayat]);
+
+  useEffect(() => {
+    const el = dialogRef.current;
+    if (!el) return;
+    if (konfirmasi && !el.open) el.showModal();
+    else if (!konfirmasi && el.open) el.close();
+  }, [konfirmasi]);
 
   const jumlahPer = (id: number) => soal.filter((s) => s.bagianId === id).length;
   const bagianAda = bagian.filter((b) => jumlahPer(b.id) > 0);
@@ -51,8 +62,13 @@ export function PaketApp({ data }: { data: DataPaket }) {
   function mulaiSimulasi() {
     const r = susunSimulasi(bagian, soal, paket.durasiMenit);
     if (r.soal.length === 0) return;
-    if (!confirm(`Mulai simulasi: ${r.soal.length} soal, ${r.menit} menit.\nTimer berjalan terus sampai waktu habis atau kamu mengakhiri ujian.`)) return;
-    mulaiSesi({ mode: "simulasi", judul: `Simulasi ${paket.nama}`, soal: r.soal, endAt: Date.now() + r.menit * 60000, penuh: r.penuh });
+    setKonfirmasi({
+      judul: "Mulai Simulasi?",
+      pesan: `${r.soal.length} soal acak · ${r.menit} menit.\nTimer berjalan terus sampai waktu habis atau kamu mengakhiri ujian.`,
+      labelOk: "Mulai sekarang",
+      labelBatal: "Batal",
+      aksi: () => mulaiSesi({ mode: "simulasi", judul: `Simulasi ${paket.nama}`, soal: r.soal, endAt: Date.now() + r.menit * 60000, penuh: r.penuh }),
+    });
   }
 
   function mulaiSesi(c: { mode: Mode; judul: string; soal: SoalLatihan[]; endAt?: number; penuh?: boolean }) {
@@ -108,7 +124,7 @@ export function PaketApp({ data }: { data: DataPaket }) {
       setSisa(left);
       if (left <= 60 && !diumumkan.current.has(60)) { diumumkan.current.add(60); diumumkan.current.add(300); setPengumuman("Sisa waktu 1 menit"); }
       else if (left <= 300 && !diumumkan.current.has(300)) { diumumkan.current.add(300); setPengumuman("Sisa waktu 5 menit"); }
-      if (left <= 0) { clearInterval(id); alert("Waktu habis. Jawabanmu dinilai sekarang."); selesaiRef.current(true); }
+      if (left <= 0) { clearInterval(id); setKonfirmasi(null); selesaiRef.current(true); }
     };
     const id = setInterval(tick, 1000);
     tick();
@@ -141,7 +157,7 @@ export function PaketApp({ data }: { data: DataPaket }) {
   useEffect(() => {
     if (layar.t !== "sesi") return;
     const f = (e: KeyboardEvent) => {
-      if (!S || e.ctrlKey || e.metaKey || e.altKey) return;
+      if (!S || dialogRef.current?.open || e.ctrlKey || e.metaKey || e.altKey) return;
       if (["INPUT", "SELECT", "TEXTAREA"].includes((document.activeElement as HTMLElement | null)?.tagName ?? "")) return;
       const k = e.key.toUpperCase();
       const n = S.soal[S.idx].pilihan.length;
@@ -160,17 +176,60 @@ export function PaketApp({ data }: { data: DataPaket }) {
     if (!S) return;
     const kosong = S.jawab.filter((j) => j == null).length;
     const ragu = S.ragu.filter(Boolean).length;
-    let msg = "Akhiri dan lihat hasil?";
-    if (kosong || ragu) msg = `Masih ada ${kosong} soal kosong${ragu ? ` dan ${ragu} ragu-ragu` : ""}.\n` + msg;
-    if (confirm(msg)) selesai(false);
+    const pesan = kosong || ragu
+      ? `Masih ada ${kosong} soal kosong${ragu ? ` dan ${ragu} ragu-ragu` : ""}.\nAkhiri dan lihat hasil sekarang?`
+      : "Akhiri dan lihat hasil sekarang?";
+    setKonfirmasi({
+      judul: S.mode === "simulasi" ? "Akhiri ujian?" : "Selesai latihan?",
+      pesan,
+      labelOk: "Akhiri & lihat hasil",
+      labelBatal: "Lanjut mengerjakan",
+      aksi: () => selesai(false),
+    });
   }
 
   function ke(menu: Layar) { try { localStorage.removeItem(kunciSesi); } catch { /* abaikan */ } setS(null); setLayar(menu); window.scrollTo(0, 0); }
+
+  const dialogKonfirmasi = (
+    <dialog
+      ref={dialogRef}
+      className="konfirmasi"
+      aria-labelledby={konfirmasiJudulId}
+      data-testid="konfirmasi-dialog"
+      onClose={() => setKonfirmasi(null)}
+      onClick={(e) => { if (e.target === dialogRef.current) setKonfirmasi(null); }}
+    >
+      {konfirmasi && (
+        <>
+          <h2 id={konfirmasiJudulId}>{konfirmasi.judul}</h2>
+          <p data-testid="konfirmasi-pesan">{konfirmasi.pesan}</p>
+          <div className="row">
+            <button type="button" data-testid="konfirmasi-batal" onClick={() => setKonfirmasi(null)}>
+              {konfirmasi.labelBatal ?? "Batal"}
+            </button>
+            <button
+              type="button"
+              className={konfirmasi.bahaya ? "danger" : "primary"}
+              data-testid="konfirmasi-ok"
+              onClick={() => {
+                const { aksi } = konfirmasi;
+                setKonfirmasi(null);
+                aksi();
+              }}
+            >
+              {konfirmasi.labelOk}
+            </button>
+          </div>
+        </>
+      )}
+    </dialog>
+  );
 
   // ---------- menu ----------
   if (layar.t === "menu") {
     return (
       <>
+        {dialogKonfirmasi}
         <h1>{paket.nama}</h1>
         {paket.deskripsi && <p className="muted">{paket.deskripsi}</p>}
         <div className="card">
@@ -215,7 +274,14 @@ export function PaketApp({ data }: { data: DataPaket }) {
                   ))}
                 </tbody>
               </table>
-              <p><button type="button" className="ghost" onClick={() => { if (confirm("Hapus semua riwayat simulasi paket ini di browser ini?")) { simpan.set(kunciRiwayat, []); setRiwayat([]); } }}>Hapus riwayat</button></p>
+              <p><button type="button" className="ghost" onClick={() => setKonfirmasi({
+                judul: "Hapus riwayat simulasi?",
+                pesan: "Semua riwayat simulasi paket ini di browser ini akan dihapus.",
+                labelOk: "Hapus riwayat",
+                labelBatal: "Batal",
+                bahaya: true,
+                aksi: () => { simpan.set(kunciRiwayat, []); setRiwayat([]); },
+              })}>Hapus riwayat</button></p>
             </>
           ) : <p className="muted">Belum ada. Riwayat disimpan di browser ini saja.</p>}
         </div>
@@ -235,8 +301,13 @@ export function PaketApp({ data }: { data: DataPaket }) {
 
   // ---------- hasil ----------
   if (layar.t === "hasil" && S) {
-    return <Hasil S={S} bagian={bagian} hasil={layar.hasil} waktuHabis={layar.waktuHabis} durasi={layar.durasi}
-      onMenu={() => ke({ t: "menu" })} onUlang={mulaiSimulasi} />;
+    return (
+      <>
+        {dialogKonfirmasi}
+        <Hasil S={S} bagian={bagian} hasil={layar.hasil} waktuHabis={layar.waktuHabis} durasi={layar.durasi}
+          onMenu={() => ke({ t: "menu" })} onUlang={mulaiSimulasi} />
+      </>
+    );
   }
 
   // ---------- sesi ----------
@@ -252,6 +323,7 @@ export function PaketApp({ data }: { data: DataPaket }) {
 
   return (
     <>
+      {dialogKonfirmasi}
       <div className="spread">
         <div><b>{S.judul}</b><br /><span className="tag">{b.kode}</span> <span className="muted">{s.topik} · Soal <span data-testid="nomor-soal">{S.idx + 1}</span> dari {S.soal.length}</span></div>
         <div className="sr" role="status" aria-live="polite" data-testid="pengumuman-waktu">{pengumuman}</div>
@@ -351,6 +423,7 @@ function Hasil({ S, bagian, hasil, waktuHabis, durasi, onMenu, onUlang }: {
   return (
     <>
       <h1>Hasil {S.judul}</h1>
+      {waktuHabis && <p className="note" data-testid="waktu-habis-note">Waktu habis. Jawabanmu sudah dinilai otomatis.</p>}
       <div className="card">
         <div className="spread">
           <div className="big" data-testid="skor-total">{hasil.total}</div>

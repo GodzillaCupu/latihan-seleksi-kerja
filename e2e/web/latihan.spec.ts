@@ -54,12 +54,12 @@ test.describe("latihan per bagian", () => {
   });
 
   test("selesai latihan -> hasil tanpa riwayat dan tanpa verdict passing grade", async ({ page }) => {
-    page.on("dialog", (d) => d.accept());
     await page.goto("/e2e-mini/mini");
     await page.getByTestId("latihan-MINI").click();
     await page.getByTestId("mulai-latihan").click();
     await page.getByTestId("opsi-C").click();
     await page.getByTestId("btn-akhiri").click();
+    await page.getByTestId("konfirmasi-ok").click();
     await expect(page.getByTestId("skor-total")).toHaveText("5");
     await expect(page.getByTestId("status-lulus")).toHaveCount(0);
     await page.getByTestId("btn-menu").click();

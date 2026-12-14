@@ -3,9 +3,10 @@ import { expect, test, type Page } from "@playwright/test";
 const URL_MINI = "/e2e-mini/mini";
 
 async function mulai(page: Page, path = URL_MINI) {
-  page.on("dialog", (d) => void d.accept()); // konfirmasi mulai + beforeunload saat reload
+  page.on("dialog", (d) => void d.accept()); // beforeunload saat reload
   await page.goto(path);
   await page.getByTestId("mulai-simulasi").click();
+  await page.getByTestId("konfirmasi-ok").click();
   await expect(page.getByTestId("nomor-soal")).toHaveText("1");
 }
 const kunciSesi = (page: Page) => page.evaluate(() => Object.keys(localStorage).filter((k) => k.startsWith("lsk-sesi-")));
@@ -51,6 +52,7 @@ test.describe("simulasi dilanjutkan setelah reload", () => {
     await page.reload();
     await expect(page.getByTestId("nomor-soal")).toHaveText("1");
     await page.getByTestId("btn-akhiri").click();
+    await page.getByTestId("konfirmasi-ok").click();
     await expect(page.getByTestId("skor-total")).toBeVisible();
     expect(await kunciSesi(page)).toHaveLength(0);
     await page.reload();
@@ -61,6 +63,7 @@ test.describe("simulasi dilanjutkan setelah reload", () => {
   test("tombol 'Kembali ke paket' dari hasil tidak meninggalkan sesi lama", async ({ page }) => {
     await mulai(page);
     await page.getByTestId("btn-akhiri").click();
+    await page.getByTestId("konfirmasi-ok").click();
     await page.getByTestId("btn-menu").click();
     expect(await kunciSesi(page)).toHaveLength(0);
   });
@@ -103,6 +106,7 @@ test.describe("simulasi dilanjutkan setelah reload", () => {
     await page.goto(URL_MINI);
     // kunci sesi memakai id paket: mulai sekali lalu timpa isinya
     await page.getByTestId("mulai-simulasi").click();
+    await page.getByTestId("konfirmasi-ok").click();
     await expect.poll(() => kunciSesi(page)).toHaveLength(1);
     await page.evaluate(() => {
       const k = Object.keys(localStorage).find((x) => x.startsWith("lsk-sesi-"))!;
@@ -141,7 +145,9 @@ test.describe("pengumuman waktu (aria-live)", () => {
     await page.clock.fastForward("09:30");
     await expect(page.getByTestId("pengumuman-waktu")).toHaveText("Sisa waktu 1 menit");
     await page.getByTestId("btn-akhiri").click();
+    await page.getByTestId("konfirmasi-ok").click();
     await page.getByTestId("btn-ulang").click();
+    await page.getByTestId("konfirmasi-ok").click();
     await expect(page.getByTestId("nomor-soal")).toHaveText("1");
     await expect(page.getByTestId("pengumuman-waktu")).toHaveText("");
   });

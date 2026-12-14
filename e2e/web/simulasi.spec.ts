@@ -4,18 +4,23 @@ const ke = async (page: Page, path = "/e2e-mini/mini") => { await page.goto(path
 
 /** Mulai simulasi dan terima dialog konfirmasi; mengembalikan pesan dialog. */
 async function mulai(page: Page) {
-  const pesan: string[] = [];
-  page.on("dialog", (d) => { pesan.push(d.message()); void d.accept(); });
   await page.getByTestId("mulai-simulasi").click();
+  const pesan = (await page.getByTestId("konfirmasi-pesan").textContent()) ?? "";
+  await page.getByTestId("konfirmasi-ok").click();
   await expect(page.getByTestId("nomor-soal")).toHaveText("1");
-  return pesan;
+  return [pesan];
+}
+
+async function akhiri(page: Page) {
+  await page.getByTestId("btn-akhiri").click();
+  await page.getByTestId("konfirmasi-ok").click();
 }
 
 test.describe("simulasi", () => {
   test("mulai: konfirmasi berisi jumlah soal & menit; timer berjalan; 5 soal (3 + 2)", async ({ page }) => {
     await ke(page);
     const pesan = await mulai(page);
-    expect(pesan[0]).toContain("5 soal, 10 menit");
+    expect(pesan[0]).toContain("5 soal acak · 10 menit");
     await expect(page.getByTestId("timer")).toContainText(/⏱ (09|10):\d\d/);
     await expect(page.getByTestId("nav-grid").getByRole("button")).toHaveCount(5);
     const t1 = await page.getByTestId("timer").textContent();
@@ -25,8 +30,9 @@ test.describe("simulasi", () => {
 
   test("batal konfirmasi tidak memulai simulasi", async ({ page }) => {
     await ke(page);
-    page.on("dialog", (d) => void d.dismiss());
     await page.getByTestId("mulai-simulasi").click();
+    await page.getByTestId("konfirmasi-batal").click();
+    await expect(page.getByTestId("konfirmasi-dialog")).toBeHidden();
     await expect(page.getByTestId("tabel-riwayat")).toHaveCount(0);
     await expect(page.getByTestId("mulai-simulasi")).toBeVisible();
   });
@@ -83,17 +89,14 @@ test.describe("simulasi", () => {
 
   test("tombol 'Akhiri ujian': konfirmasi menyebut soal kosong dan ragu; batal tetap di soal", async ({ page }) => {
     await ke(page);
-    const pesan: string[] = [];
-    let terima = false;
-    page.on("dialog", (d) => { pesan.push(d.message()); void (d.message().startsWith("Mulai simulasi") || terima ? d.accept() : d.dismiss()); });
-    await page.getByTestId("mulai-simulasi").click();
+    await mulai(page);
     await page.getByTestId("opsi-C").click();
     await page.getByTestId("btn-ragu").click();
     await page.getByTestId("btn-akhiri").click();
-    expect(pesan.at(-1)).toContain("Masih ada 4 soal kosong dan 1 ragu-ragu");
+    await expect(page.getByTestId("konfirmasi-pesan")).toContainText("Masih ada 4 soal kosong dan 1 ragu-ragu");
+    await page.getByTestId("konfirmasi-batal").click();
     await expect(page.getByTestId("skor-total")).toHaveCount(0); // dibatalkan
-    terima = true;
-    await page.getByTestId("btn-akhiri").click();
+    await akhiri(page);
     await expect(page.getByTestId("skor-total")).toBeVisible();
   });
 
@@ -104,7 +107,7 @@ test.describe("simulasi", () => {
       await page.getByTestId(i <= 3 ? "opsi-C" : "opsi-E").click();
       if (i < 5) await page.getByTestId("btn-next").click();
     }
-    await page.getByTestId("btn-akhiri").click();
+    await akhiri(page);
     // 3 x 5 (benar_salah) + 2 x 5 (skor maksimal)
     await expect(page.getByTestId("skor-total")).toHaveText("25");
     await expect(page.getByTestId("status-lulus")).toHaveText("Memenuhi semua passing grade");
@@ -122,7 +125,7 @@ test.describe("simulasi", () => {
       await page.getByTestId(i <= 3 ? "opsi-A" : "opsi-E").click();
       if (i < 5) await page.getByTestId("btn-next").click();
     }
-    await page.getByTestId("btn-akhiri").click();
+    await akhiri(page);
     await expect(page.getByTestId("skor-total")).toHaveText("10");
     await expect(page.getByTestId("status-lulus")).toHaveText("Belum memenuhi passing grade");
     await expect(page.getByTestId("skor-MINI")).toContainText("Belum");
@@ -132,7 +135,7 @@ test.describe("simulasi", () => {
   test("tanpa jawaban sama sekali: skor 0", async ({ page }) => {
     await ke(page);
     await mulai(page);
-    await page.getByTestId("btn-akhiri").click();
+    await akhiri(page);
     await expect(page.getByTestId("skor-total")).toHaveText("0");
     await expect(page.getByTestId("status-lulus")).toContainText("Belum");
   });
@@ -146,7 +149,7 @@ test.describe("simulasi", () => {
     await page.getByTestId("opsi-A").click(); // soal 2 (MINI) salah
     await page.getByTestId("btn-ragu").click();
     // soal 3-5 kosong
-    await page.getByTestId("btn-akhiri").click();
+    await akhiri(page);
     const f = page.getByTestId("filter-review");
     const item = page.getByTestId("review-item");
     await expect(item).toHaveCount(5);
@@ -166,25 +169,24 @@ test.describe("simulasi", () => {
 
   test("hasil: menu kembali, simulasi lagi memulai sesi baru", async ({ page }) => {
     await ke(page);
-    const pesan = await mulai(page);
-    await page.getByTestId("btn-akhiri").click();
+    await mulai(page);
+    await akhiri(page);
     await page.getByTestId("btn-ulang").click();
+    await expect(page.getByTestId("konfirmasi-pesan")).toContainText("5 soal acak · 10 menit");
+    await page.getByTestId("konfirmasi-ok").click();
     await expect(page.getByTestId("nomor-soal")).toHaveText("1");
-    expect(pesan.filter((m) => m.startsWith("Mulai simulasi"))).toHaveLength(2);
-    await page.getByTestId("btn-akhiri").click();
+    await akhiri(page);
     await page.getByTestId("btn-menu").click();
     await expect(page.getByTestId("mulai-simulasi")).toBeVisible();
   });
 
   test("'Simulasi lagi' lalu batal konfirmasi tidak boleh menyisakan halaman kosong", async ({ page }) => {
     await ke(page);
-    let terima = true;
-    page.on("dialog", (d) => void (terima ? d.accept() : d.dismiss()));
-    await page.getByTestId("mulai-simulasi").click();
-    await page.getByTestId("btn-akhiri").click();
+    await mulai(page);
+    await akhiri(page);
     await expect(page.getByTestId("skor-total")).toBeVisible();
-    terima = false;
     await page.getByTestId("btn-ulang").click();
+    await page.getByTestId("konfirmasi-batal").click();
     await expect(page.getByTestId("skor-total")).toBeVisible();
   });
 
@@ -192,24 +194,22 @@ test.describe("simulasi", () => {
     await ke(page, "/e2e-mini/kurang");
     await expect(page.getByText("Bank soal belum cukup")).toBeVisible();
     const pesan = await mulai(page);
-    expect(pesan[0]).toContain("2 soal, 5 menit");
+    expect(pesan[0]).toContain("2 soal acak · 5 menit");
     await page.getByTestId("opsi-C").click();
-    await page.getByTestId("btn-akhiri").click();
+    await akhiri(page);
     await expect(page.getByTestId("skor-total")).toHaveText("5");
     await expect(page.getByTestId("status-lulus")).toHaveCount(0);
     await expect(page.getByText("belum memakai jumlah soal penuh")).toBeVisible();
   });
 
-  test("waktu habis: alert lalu hasil otomatis (jam dipercepat)", async ({ page }) => {
+  test("waktu habis: hasil otomatis tanpa dialog pemblokir (jam dipercepat)", async ({ page }) => {
     await page.clock.install();
     await ke(page, "/e2e-mini/kurang");
-    const pesan: string[] = [];
-    page.on("dialog", (d) => { pesan.push(d.message()); void d.accept(); });
-    await page.getByTestId("mulai-simulasi").click();
+    await mulai(page);
     await expect(page.getByTestId("timer")).toContainText(/(04:5\d|05:00)/);
     await page.clock.fastForward("05:05");
     await expect(page.getByTestId("skor-total")).toBeVisible();
-    expect(pesan.some((m) => m.includes("Waktu habis"))).toBe(true);
+    await expect(page.getByTestId("waktu-habis-note")).toBeVisible();
     await expect(page.getByText("(waktu habis)")).toBeVisible();
   });
 
@@ -233,7 +233,7 @@ test.describe("riwayat", () => {
       await page.getByTestId(i <= 3 ? "opsi-C" : "opsi-E").click();
       if (i < 5) await page.getByTestId("btn-next").click();
     }
-    await page.getByTestId("btn-akhiri").click();
+    await akhiri(page);
     await page.getByTestId("btn-menu").click();
     const tabel = page.getByTestId("tabel-riwayat");
     await expect(tabel).toContainText("25");
@@ -247,8 +247,9 @@ test.describe("riwayat", () => {
     await page.goto("/e2e-mini/kurang");
     await expect(page.getByTestId("tabel-riwayat")).toHaveCount(0);
 
-    await page.goto("/e2e-mini/mini"); // handler dialog dari mulai() masih aktif
+    await page.goto("/e2e-mini/mini");
     await page.getByRole("button", { name: "Hapus riwayat" }).click();
+    await page.getByTestId("konfirmasi-ok").click();
     await expect(page.getByTestId("tabel-riwayat")).toHaveCount(0);
     await page.reload();
     await expect(page.getByTestId("tabel-riwayat")).toHaveCount(0);
@@ -280,11 +281,12 @@ test.describe("mobile", () => {
     await expect(page.getByTestId("nav-grid")).toBeVisible();
   });
   test("smoke: simulasi dan hasil di layar sempit", async ({ page }) => {
-    page.on("dialog", (d) => void d.accept());
     await page.goto("/e2e-mini/mini");
     await page.getByTestId("mulai-simulasi").tap();
+    await page.getByTestId("konfirmasi-ok").tap();
     await page.getByTestId("opsi-C").tap();
     await page.getByTestId("btn-akhiri").tap();
+    await page.getByTestId("konfirmasi-ok").tap();
     await expect(page.getByTestId("skor-total")).toBeVisible();
     expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(1);
   });

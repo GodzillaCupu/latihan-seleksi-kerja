@@ -99,13 +99,16 @@ a.tile:hover, button.tile:hover:not(:disabled) { border-color:var(--accent); }
 button:focus-visible, a:focus-visible, select:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
 .bar-nav { font-size:.9rem; }
 
-/* dialog donasi */
+/* dialog donasi & konfirmasi */
 button.donate-trigger { background:none; border:0; padding:0; color:var(--muted); text-decoration:underline; cursor:pointer; font-size:.85rem; }
-dialog.donasi { max-width:min(26rem, calc(100vw - 2rem)); border:1px solid var(--line); border-radius:12px; padding:1.25rem; background:var(--card); color:inherit; }
-dialog.donasi::backdrop { background:rgba(0,0,0,.55); }
-dialog.donasi h2 { margin-top:0; }
+dialog.donasi, dialog.konfirmasi { max-width:min(26rem, calc(100vw - 2rem)); width:100%; border:1px solid var(--line); border-radius:12px; padding:1.25rem; background:var(--card); color:inherit; }
+dialog.donasi::backdrop, dialog.konfirmasi::backdrop { background:rgba(0,0,0,.55); }
+dialog.donasi h2, dialog.konfirmasi h2 { margin-top:0; }
+dialog.konfirmasi p { white-space:pre-line; margin:0 0 1rem; }
+dialog.konfirmasi .row { justify-content:flex-end; }
+button.danger { background:var(--bad); border-color:var(--bad); color:#fff; font-weight:600; }
 .donasi-qr { text-align:center; margin:1rem 0; }
 .donasi-qr .qr-card { display:inline-block; background:#fff; padding:.75rem; border-radius:12px; line-height:0; }
 .donasi-qr .qr-card img { width:220px; height:220px; }
-@media (max-width:640px) { .donasi-qr { display:none; } dialog.donasi a.btn.primary { flex:1; text-align:center; padding:.8rem 1rem; font-size:1.05rem; } }
+@media (max-width:640px) { .donasi-qr { display:none; } dialog.donasi a.btn.primary, dialog.konfirmasi .row button { flex:1; text-align:center; padding:.75rem 1rem; } }
 a.btn.primary { background:var(--accent); border-color:var(--accent); color:var(--on-accent); font-weight:600; }
