@@ -32,7 +32,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main className="wrap">{children}</main>
         <footer className="foot muted">
           <p>Soal latihan buatan kontributor, bukan soal asli instansi.</p>
-          <p>© 2026 <a href="https://github.com/GodzillaCupu" target="_blank" rel="noopener noreferrer">GodzillaCupu</a> · Kode MIT · Soal CC BY 4.0</p>
+          <p>© 2026 <a href="https://github.com/GodzillaCupu" target="_blank" rel="noopener noreferrer">GodzillaCupu</a> · Kode MIT · Soal CC BY 4.0 · Kontak: <a href="mailto:prasetyo.djufri@gmail.com"> Developer</a></p>
         </footer>
       </body>
     </html>
